@@ -44,6 +44,34 @@ pip install ".[gui]"     # + PyQt5 for the PyMOL dialog
 pip install ".[dev]"     # + pyflakes
 ```
 
+## Install into PyMOL
+
+**Option A — plugin zip (recommended).** Build and install the plugin archive:
+
+```bash
+python scripts/make_plugin_zip.py    # -> dist/degron_finder_pymol.zip
+```
+
+Then in PyMOL: **Plugin → Install Plugin…** → select `degron_finder_pymol.zip` → restart PyMOL.
+The entry script and the `degron_finder` package sit at the zip root, which is
+the layout PyMOL's installer expects. Do **not** install the GitHub "Source
+code (zip)" — it nests everything under `degpred001-main/` and the plugin will
+not load.
+
+**Option B — manual copy.** Copy `degron_finder_v11.py` **and** the
+`degron_finder/` folder (both must stay together) into PyMOL's startup
+directory:
+
+- Linux/Mac: `~/.pymol/startup/`
+- Windows: `%APPDATA%\Pymol\startup\`
+
+Restart PyMOL → **Plugin → Degron Finder**. To find the exact directory for
+your installation, run in PyMOL's console:
+
+```python
+from pymol.plugins.installation import installed_path; print(installed_path())
+```
+
 ## Usage
 
 Headless/pure (no PyMOL needed for models, scanning, scoring, config):
