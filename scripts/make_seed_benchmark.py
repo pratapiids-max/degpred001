@@ -13,6 +13,7 @@ exports (UbiBrowser, E3Atlas, BioGRID) in the same JSON schema for production
 calibration.
 """
 import json
+import zlib
 from typing import Dict, List, Tuple
 import random
 import re
@@ -127,7 +128,7 @@ def main() -> None:
     out_rows = []
     for motif in DEGRON_DB:
         for k in range(8):
-            rng = random.Random(hash((motif.key, k)) % (2**32))
+            rng = random.Random(zlib.crc32(f"{motif.key}:{k}".encode()))
             seg, placement = expand_pattern(motif.pattern, rng)
             window = make_window(seg, placement, rng)
             span_start = window.index(seg) if placement != "n" else 0

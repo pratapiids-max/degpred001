@@ -154,3 +154,43 @@ class TestBenchmarkHarness(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
+
+class TestPipelineOrderingContract(unittest.TestCase):
+    """Regression: run_scan must annotate each hit with ITS OWN raw features.
+
+    The original bug annotated after apply_cooperative_synergy had re-sorted
+    the hits, zipping sorted hits against unsorted raw hits. The contract
+    below (each hit's probability equals the model on its own features) is
+    what the in-loop annotation preserves.
+    """
+
+    def test_annotation_is_per_hit_correct(self):
+        from degron_finder.scoring import DegronScorer
+
+        recs = make_records("AAAAKENAAADEETGEAAAA")
+        raws = SequenceScanner().scan_records(recs, motifs=DEGRON_DB)
+        self.assertGreaterEqual(len(raws), 3)
+        scorer = DegronScorer()
+        hits = [scorer.score(rh, None) for rh in raws]
+
+        # model driven almost entirely by motif weight -> hit-specific probabilities
+        rows = [({"motif_base_weight": float(w)}, 1) for w in range(40, 50)]
+        rows += [({"motif_base_weight": float(w)}, 0) for w in range(10, 20)]
+        model = LogisticModel.train(rows, epochs=300)
+        calibrator = CalibratedScorer(model)
+
+        for hit, rh in zip(hits, raws):
+            calibrator.annotate(hit, rh, recs)
+
+        for hit, rh in zip(hits, raws):
+            expected = model.predict_proba(FeatureExtractor().extract(rh, recs))
+            self.assertAlmostEqual(hit.calibrated_probability, round(expected, 4))
+
+        # and annotation survives the synergy re-sort untouched
+        scored = scorer.apply_cooperative_synergy(hits)
+        for hit, rh in zip(hits, raws):
+            self.assertAlmostEqual(
+                hit.calibrated_probability,
+                round(model.predict_proba(FeatureExtractor().extract(rh, recs)), 4),
+            )

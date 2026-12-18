@@ -122,7 +122,7 @@ shim still provides `__init_plugin__`, the `degron_finder_v8` menu item, and the
 python3 -m unittest discover -s tests -v
 ```
 
-42 tests cover sequence decoding, PTM loading, motif scanning (location gates,
+59 tests cover sequence decoding, PTM loading, motif scanning (location gates,
 chain breaks, flanks, span-length filters), scoring (no-context and with a
 duck-typed fake context), cooperative synergy rules, the knowledge-base pack
 loader, and binary resolution. No PyMOL or PyQt5 required.

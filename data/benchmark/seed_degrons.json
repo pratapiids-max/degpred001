@@ -3,179 +3,180 @@
     "key": "seed_gloop_zf_0",
     "motif_key": "gloop_zf",
     "pathway": "CRL4-CRBN",
-    "window": "EEEEEEEEEEEEEEEEEEECNCCGL",
+    "window": "DDDDDDDDDDDDDDDDDDDDCQWCG",
     "ptm_tags": {}
   },
   {
     "key": "seed_gloop_zf_1",
     "motif_key": "gloop_zf",
     "pathway": "CRL4-CRBN",
-    "window": "HHHHHHHHHHHHHHHHHHCLGCGCC",
+    "window": "GGGGGGGGGGGGGGGGGGCRMCGLL",
     "ptm_tags": {}
   },
   {
     "key": "seed_gloop_zf_2",
     "motif_key": "gloop_zf",
     "pathway": "CRL4-CRBN",
-    "window": "FFFFFFFFFFFFFFFFCTYCGQQQQ",
+    "window": "NNNNNNNNNNNNNNNNNNCIDCGII",
     "ptm_tags": {}
   },
   {
     "key": "seed_gloop_zf_3",
     "motif_key": "gloop_zf",
     "pathway": "CRL4-CRBN",
-    "window": "AAAAAAAAAAAAAAAAACLSCGKKK",
+    "window": "LLLLLLLLLLLLLLLLLLCHNCGNN",
     "ptm_tags": {}
   },
   {
     "key": "seed_gloop_zf_4",
     "motif_key": "gloop_zf",
     "pathway": "CRL4-CRBN",
-    "window": "TTTTTTTTTTTTTTCWNCGGGGGGG",
+    "window": "HHHHHHHHHHHHHHHHCRMCGTTTT",
     "ptm_tags": {}
   },
   {
     "key": "seed_gloop_zf_5",
     "motif_key": "gloop_zf",
     "pathway": "CRL4-CRBN",
-    "window": "DDDDDDDDDDDDDDDDDDDCCACGK",
+    "window": "PPPPPPPPPPPPPPCAWCGQQQQQQ",
     "ptm_tags": {}
   },
   {
     "key": "seed_gloop_zf_6",
     "motif_key": "gloop_zf",
     "pathway": "CRL4-CRBN",
-    "window": "CCCCCCCCCCCCCCCCCCDLCGPPP",
+    "window": "LLLLLLLLLLLLLLLLLLLLCNKCG",
     "ptm_tags": {}
   },
   {
     "key": "seed_gloop_zf_7",
     "motif_key": "gloop_zf",
     "pathway": "CRL4-CRBN",
-    "window": "TTTTTTTTTTTTTTTTTTTTCEECG",
+    "window": "LLLLLLLLLLLLLLLLLLCMRCGYY",
     "ptm_tags": {}
   },
   {
     "key": "seed_gloop_bhp_0",
     "motif_key": "gloop_bhp",
     "pathway": "CRL4-CRBN",
-    "window": "PPPPPPPPPPPPPPPPPPGKCCCCC",
+    "window": "SSSSSSSSSSSSSSSSSSSSSGPPP",
     "ptm_tags": {}
   },
   {
     "key": "seed_gloop_bhp_1",
     "motif_key": "gloop_bhp",
     "pathway": "CRL4-CRBN",
-    "window": "VVVVVVVVVVVVVVVVVVVVVVGVI",
+    "window": "AAAAAAAAAAAAAAAAAAANRGCAA",
     "ptm_tags": {}
   },
   {
     "key": "seed_gloop_bhp_2",
     "motif_key": "gloop_bhp",
     "pathway": "CRL4-CRBN",
-    "window": "QQQQQQQQQQQQQQQQQQQQGKMRR",
+    "window": "IIIIIIIIIIIIIIIIIIIIITGRR",
     "ptm_tags": {}
   },
   {
     "key": "seed_gloop_bhp_3",
     "motif_key": "gloop_bhp",
     "pathway": "CRL4-CRBN",
-    "window": "VVVVVVVVVVVVVVVVVVVVVGLLL",
+    "window": "MMMMMMMMMMMMMMMMMMMMMSGQH",
     "ptm_tags": {}
   },
   {
     "key": "seed_gloop_bhp_4",
     "motif_key": "gloop_bhp",
     "pathway": "CRL4-CRBN",
-    "window": "YYYYYYYYYYYYYYYYYYYYYCGLE",
+    "window": "SSSSSSSSSSSSSSSSSQYGLLPPP",
     "ptm_tags": {}
   },
   {
     "key": "seed_gloop_bhp_5",
     "motif_key": "gloop_bhp",
     "pathway": "CRL4-CRBN",
-    "window": "KKKKKKKKKKKKKKKKKKKKKKKWG",
+    "window": "GGGGGGGGGGGGGGGGYDGYTTTTT",
     "ptm_tags": {}
   },
   {
     "key": "seed_gloop_bhp_6",
     "motif_key": "gloop_bhp",
     "pathway": "CRL4-CRBN",
-    "window": "DDDDDDDDDDDDDDDDDDNGNNNNN",
+    "window": "VVVVVVVVVVVVVVVVVVVVVGAAA",
     "ptm_tags": {}
   },
   {
     "key": "seed_gloop_bhp_7",
     "motif_key": "gloop_bhp",
     "pathway": "CRL4-CRBN",
-    "window": "NNNNNNNNNNNNNNNNNNNNWGGID",
+    "window": "HHHHHHHHHHHHHHHHHGMDDDDDD",
     "ptm_tags": {}
   },
   {
     "key": "seed_glue_non_gloop_0",
     "motif_key": "glue_non_gloop",
     "pathway": "CRL4-CRBN",
-    "window": "TTTTTTTTTTTTTTTTTTTTGNIQR",
+    "window": "EEEEEEEEEEEEEEEEQSTSSLLLL",
     "ptm_tags": {}
   },
   {
     "key": "seed_glue_non_gloop_1",
     "motif_key": "glue_non_gloop",
     "pathway": "CRL4-CRBN",
-    "window": "HHHHHHHHHHHHHHHHHHHHNVSRT",
+    "window": "GGGGGGGGGGGGGGQMSLDRRRRRR",
     "ptm_tags": {}
   },
   {
     "key": "seed_glue_non_gloop_2",
     "motif_key": "glue_non_gloop",
     "pathway": "CRL4-CRBN",
-    "window": "NNNNNNNNNNNNNNNNNNNNATVNE",
+    "window": "VVVVVVVVVVVVVVVVVVVVNISTT",
     "ptm_tags": {}
   },
   {
     "key": "seed_glue_non_gloop_3",
     "motif_key": "glue_non_gloop",
     "pathway": "CRL4-CRBN",
-    "window": "IIIIIIIIIIIIIIQKPNDGGGGGG",
+    "window": "SSSSSSSSSSSSSSDYTTSLLLLLL",
     "ptm_tags": {}
   },
   {
     "key": "seed_glue_non_gloop_4",
     "motif_key": "glue_non_gloop",
     "pathway": "CRL4-CRBN",
-    "window": "NNNNNNNNNNNNNNNNPPQNFFFFF",
+    "window": "LLLLLLLLLLLLLLLLLLQESVDII",
     "ptm_tags": {}
   },
   {
     "key": "seed_glue_non_gloop_5",
     "motif_key": "glue_non_gloop",
     "pathway": "CRL4-CRBN",
-    "window": "TTTTTTTTTTTTTTTTTTSKTFTSS",
+    "window": "DDDDDDDDDDDDDDDDDDDQENTDS",
     "ptm_tags": {}
   },
   {
     "key": "seed_glue_non_gloop_6",
     "motif_key": "glue_non_gloop",
     "pathway": "CRL4-CRBN",
-    "window": "CCCCCCCCCCCCCCTYPSNPPPPPP",
+    "window": "LLLLLLLLLLLLLLDPSNNLLLLLL",
     "ptm_tags": {}
   },
   {
     "key": "seed_glue_non_gloop_7",
     "motif_key": "glue_non_gloop",
     "pathway": "CRL4-CRBN",
-    "window": "SSSSSSSSSSSSSSSSSSSGTKTTT",
+    "window": "PPPPPPPPPPPPPPPPPPQTPAERR",
     "ptm_tags": {}
   },
   {
     "key": "seed_phos_btrcp_0",
     "motif_key": "phos_btrcp",
     "pathway": "CRL1-SCF",
-    "window": "TTTTTTTTTTTTTTTTTTDSGCAPT",
+    "window": "LLLLLLLLLLLLLLLSSGNFSGGGG",
     "ptm_tags": {
       "PHOSPHO": [
-        "20",
-        "25"
+        "16",
+        "17",
+        "21"
       ]
     }
   },
@@ -183,11 +184,12 @@
     "key": "seed_phos_btrcp_1",
     "motif_key": "phos_btrcp",
     "pathway": "CRL1-SCF",
-    "window": "SSSSSSSSSSSSSDTGEYDIIIIII",
+    "window": "EEEEEEEEEEEEEEEEEEEGSGTFS",
     "ptm_tags": {
       "PHOSPHO": [
-        "15",
-        "18"
+        "21",
+        "23",
+        "25"
       ]
     }
   },
@@ -195,12 +197,12 @@
     "key": "seed_phos_btrcp_2",
     "motif_key": "phos_btrcp",
     "pathway": "CRL1-SCF",
-    "window": "CCCCCCCCCCCCCCGSGHTTKKKKK",
+    "window": "WWWWWWWWWWWWWWWWWGTGTGQTM",
     "ptm_tags": {
       "PHOSPHO": [
-        "16",
         "19",
-        "20"
+        "21",
+        "24"
       ]
     }
   },
@@ -208,31 +210,7 @@
     "key": "seed_phos_btrcp_3",
     "motif_key": "phos_btrcp",
     "pathway": "CRL1-SCF",
-    "window": "VVVVVVVVVVVVVDTGILLELLLLL",
-    "ptm_tags": {
-      "PHOSPHO": [
-        "15"
-      ]
-    }
-  },
-  {
-    "key": "seed_phos_btrcp_4",
-    "motif_key": "phos_btrcp",
-    "pathway": "CRL1-SCF",
-    "window": "SSSSSSSSSSSSSSSSGPHTTTTTT",
-    "ptm_tags": {
-      "PHOSPHO": [
-        "15",
-        "16",
-        "20"
-      ]
-    }
-  },
-  {
-    "key": "seed_phos_btrcp_5",
-    "motif_key": "phos_btrcp",
-    "pathway": "CRL1-SCF",
-    "window": "VVVVVVVVVVVVVVVVVVGSGLSID",
+    "window": "RRRRRRRRRRRRRRRRRRDTGPSDI",
     "ptm_tags": {
       "PHOSPHO": [
         "20",
@@ -241,14 +219,41 @@
     }
   },
   {
-    "key": "seed_phos_btrcp_6",
+    "key": "seed_phos_btrcp_4",
     "motif_key": "phos_btrcp",
     "pathway": "CRL1-SCF",
-    "window": "AAAAAAAAAAAAAASTGVFDECCCC",
+    "window": "RRRRRRRRRRRRRRRRSTGFETSSS",
+    "ptm_tags": {
+      "PHOSPHO": [
+        "17",
+        "18",
+        "22"
+      ]
+    }
+  },
+  {
+    "key": "seed_phos_btrcp_5",
+    "motif_key": "phos_btrcp",
+    "pathway": "CRL1-SCF",
+    "window": "RRRRRRRRRRRRRGSGWYGTCCCCC",
     "ptm_tags": {
       "PHOSPHO": [
         "15",
-        "16"
+        "18",
+        "20"
+      ]
+    }
+  },
+  {
+    "key": "seed_phos_btrcp_6",
+    "motif_key": "phos_btrcp",
+    "pathway": "CRL1-SCF",
+    "window": "SSSSSSSSSSSSSSSSGSGNSQTTT",
+    "ptm_tags": {
+      "PHOSPHO": [
+        "18",
+        "21",
+        "23"
       ]
     }
   },
@@ -256,11 +261,11 @@
     "key": "seed_phos_btrcp_7",
     "motif_key": "phos_btrcp",
     "pathway": "CRL1-SCF",
-    "window": "SSSSSSSSSSSSSSSDTGHGSDCCC",
+    "window": "DDDDDDDDDDDDDDDSTGVRNEVVV",
     "ptm_tags": {
       "PHOSPHO": [
-        "17",
-        "21"
+        "16",
+        "17"
       ]
     }
   },
@@ -268,11 +273,10 @@
     "key": "seed_phos_fbxw7_0",
     "motif_key": "phos_fbxw7",
     "pathway": "CRL1-SCF",
-    "window": "RRRRRRRRRRRRRRRRRRRRPPSPT",
+    "window": "AAAAAAAAAAAAAAALITPEIIIII",
     "ptm_tags": {
       "PHOSPHO": [
-        "23",
-        "25"
+        "18"
       ]
     }
   },
@@ -280,7 +284,7 @@
     "key": "seed_phos_fbxw7_1",
     "motif_key": "phos_fbxw7",
     "pathway": "CRL1-SCF",
-    "window": "VVVVVVVVVVVVVVVVVVVVVTPDV",
+    "window": "TTTTTTTTTTTTTTTTTTTLISPID",
     "ptm_tags": {
       "PHOSPHO": [
         "22"
@@ -291,11 +295,10 @@
     "key": "seed_phos_fbxw7_2",
     "motif_key": "phos_fbxw7",
     "pathway": "CRL1-SCF",
-    "window": "RRRRRRRRRRRRRRRLLTPDQSAAA",
+    "window": "HHHHHHHHHHHHHHHHHIVTPDVVV",
     "ptm_tags": {
       "PHOSPHO": [
-        "18",
-        "22"
+        "20"
       ]
     }
   },
@@ -303,10 +306,11 @@
     "key": "seed_phos_fbxw7_3",
     "motif_key": "phos_fbxw7",
     "pathway": "CRL1-SCF",
-    "window": "FFFFFFFFFFFFFFFFVLSPLELLL",
+    "window": "EEEEEEEEEEEEEELISPNTAAAAA",
     "ptm_tags": {
       "PHOSPHO": [
-        "19"
+        "17",
+        "20"
       ]
     }
   },
@@ -314,30 +318,7 @@
     "key": "seed_phos_fbxw7_4",
     "motif_key": "phos_fbxw7",
     "pathway": "CRL1-SCF",
-    "window": "GGGGGGGGGGGGGGGPVSPSEGGGG",
-    "ptm_tags": {
-      "PHOSPHO": [
-        "18",
-        "20"
-      ]
-    }
-  },
-  {
-    "key": "seed_phos_fbxw7_5",
-    "motif_key": "phos_fbxw7",
-    "pathway": "CRL1-SCF",
-    "window": "HHHHHHHHHHHHHILTPRDDIIIII",
-    "ptm_tags": {
-      "PHOSPHO": [
-        "16"
-      ]
-    }
-  },
-  {
-    "key": "seed_phos_fbxw7_6",
-    "motif_key": "phos_fbxw7",
-    "pathway": "CRL1-SCF",
-    "window": "KKKKKKKKKKKKKKKKKKIVSPWQE",
+    "window": "CCCCCCCCCCCCCCCCCCPVSPIRE",
     "ptm_tags": {
       "PHOSPHO": [
         "21"
@@ -345,10 +326,10 @@
     }
   },
   {
-    "key": "seed_phos_fbxw7_7",
+    "key": "seed_phos_fbxw7_5",
     "motif_key": "phos_fbxw7",
     "pathway": "CRL1-SCF",
-    "window": "EEEEEEEEEEEEEEVITPLGTPPPP",
+    "window": "VVVVVVVVVVVVVVVVTPERSCCCC",
     "ptm_tags": {
       "PHOSPHO": [
         "17",
@@ -357,65 +338,33 @@
     }
   },
   {
+    "key": "seed_phos_fbxw7_6",
+    "motif_key": "phos_fbxw7",
+    "pathway": "CRL1-SCF",
+    "window": "EEEEEEEEEEEEEPPTPRDPPPPPP",
+    "ptm_tags": {
+      "PHOSPHO": [
+        "16"
+      ]
+    }
+  },
+  {
+    "key": "seed_phos_fbxw7_7",
+    "motif_key": "phos_fbxw7",
+    "pathway": "CRL1-SCF",
+    "window": "PPPPPPPPPPPPPPLVTPSFFFFFF",
+    "ptm_tags": {
+      "PHOSPHO": [
+        "17",
+        "19"
+      ]
+    }
+  },
+  {
     "key": "seed_vhl_hyp_0",
     "motif_key": "vhl_hyp",
     "pathway": "CRL2-VHL",
-    "window": "VVVVVVVVVVVVVVLSSLAPAAAAA",
-    "ptm_tags": {
-      "HYDROXY": [
-        "20"
-      ]
-    }
-  },
-  {
-    "key": "seed_vhl_hyp_1",
-    "motif_key": "vhl_hyp",
-    "pathway": "CRL2-VHL",
-    "window": "VVVVVVVVVVVVVVVVVVLLTLAPS",
-    "ptm_tags": {
-      "HYDROXY": [
-        "24"
-      ]
-    }
-  },
-  {
-    "key": "seed_vhl_hyp_2",
-    "motif_key": "vhl_hyp",
-    "pathway": "CRL2-VHL",
-    "window": "FFFFFFFFFFFFFFFFFFLTDLAPV",
-    "ptm_tags": {
-      "HYDROXY": [
-        "24"
-      ]
-    }
-  },
-  {
-    "key": "seed_vhl_hyp_3",
-    "motif_key": "vhl_hyp",
-    "pathway": "CRL2-VHL",
-    "window": "VVVVVVVVVVVVVVVVVVLFTLAPK",
-    "ptm_tags": {
-      "HYDROXY": [
-        "24"
-      ]
-    }
-  },
-  {
-    "key": "seed_vhl_hyp_4",
-    "motif_key": "vhl_hyp",
-    "pathway": "CRL2-VHL",
-    "window": "QQQQQQQQQQQQQQQQQQLEHLAPR",
-    "ptm_tags": {
-      "HYDROXY": [
-        "24"
-      ]
-    }
-  },
-  {
-    "key": "seed_vhl_hyp_5",
-    "motif_key": "vhl_hyp",
-    "pathway": "CRL2-VHL",
-    "window": "PPPPPPPPPPPPPLHRLAPFFFFFF",
+    "window": "MMMMMMMMMMMMMLTFLAPCCCCCC",
     "ptm_tags": {
       "HYDROXY": [
         "19"
@@ -423,14 +372,68 @@
     }
   },
   {
+    "key": "seed_vhl_hyp_1",
+    "motif_key": "vhl_hyp",
+    "pathway": "CRL2-VHL",
+    "window": "MMMMMMMMMMMMMLQGLAPSSSSSS",
+    "ptm_tags": {
+      "HYDROXY": [
+        "19"
+      ]
+    }
+  },
+  {
+    "key": "seed_vhl_hyp_2",
+    "motif_key": "vhl_hyp",
+    "pathway": "CRL2-VHL",
+    "window": "YYYYYYYYYYYYYLAYLAPYYYYYY",
+    "ptm_tags": {
+      "HYDROXY": [
+        "19"
+      ]
+    }
+  },
+  {
+    "key": "seed_vhl_hyp_3",
+    "motif_key": "vhl_hyp",
+    "pathway": "CRL2-VHL",
+    "window": "YYYYYYYYYYYYYYYYYYYLMLLAP",
+    "ptm_tags": {
+      "HYDROXY": [
+        "25"
+      ]
+    }
+  },
+  {
+    "key": "seed_vhl_hyp_4",
+    "motif_key": "vhl_hyp",
+    "pathway": "CRL2-VHL",
+    "window": "EEEEEEEEEEEEELNDLAPKKKKKK",
+    "ptm_tags": {
+      "HYDROXY": [
+        "19"
+      ]
+    }
+  },
+  {
+    "key": "seed_vhl_hyp_5",
+    "motif_key": "vhl_hyp",
+    "pathway": "CRL2-VHL",
+    "window": "VVVVVVVVVVVVVVVVVVVLGQLAP",
+    "ptm_tags": {
+      "HYDROXY": [
+        "25"
+      ]
+    }
+  },
+  {
     "key": "seed_vhl_hyp_6",
     "motif_key": "vhl_hyp",
     "pathway": "CRL2-VHL",
-    "window": "PPPPPPPPPPPPPPPPLIPLAPTTT",
+    "window": "LLLLLLLLLLLLLLLLLLLWELAPK",
     "ptm_tags": {
       "HYDROXY": [
-        "19",
-        "22"
+        "24"
       ]
     }
   },
@@ -438,10 +441,10 @@
     "key": "seed_vhl_hyp_7",
     "motif_key": "vhl_hyp",
     "pathway": "CRL2-VHL",
-    "window": "CCCCCCCCCCCCCCLAALAPVVVVV",
+    "window": "GGGGGGGGGGGGGGGGLWKLAPLLL",
     "ptm_tags": {
       "HYDROXY": [
-        "20"
+        "22"
       ]
     }
   },
@@ -449,560 +452,560 @@
     "key": "seed_keap1_etge_0",
     "motif_key": "keap1_etge",
     "pathway": "CRL3-BTB",
-    "window": "SSSSSSSSSSSSSSSSSSEETGEEE",
+    "window": "NNNNNNNNNNNNNNNNNEETGEQQQ",
     "ptm_tags": {}
   },
   {
     "key": "seed_keap1_etge_1",
     "motif_key": "keap1_etge",
     "pathway": "CRL3-BTB",
-    "window": "TTTTTTTTTTTTTTTTTTTTEETGE",
+    "window": "GGGGGGGGGGGGGGGGGGGDETGEE",
     "ptm_tags": {}
   },
   {
     "key": "seed_keap1_etge_2",
     "motif_key": "keap1_etge",
     "pathway": "CRL3-BTB",
-    "window": "EEEEEEEEEEEEEEEETGELLLLLL",
+    "window": "IIIIIIIIIIIIIIIIIIIEETGEV",
     "ptm_tags": {}
   },
   {
     "key": "seed_keap1_etge_3",
     "motif_key": "keap1_etge",
     "pathway": "CRL3-BTB",
-    "window": "GGGGGGGGGGGGGGGDETGEAAAAA",
+    "window": "GGGGGGGGGGGGGGGGGGGGEETGE",
     "ptm_tags": {}
   },
   {
     "key": "seed_keap1_etge_4",
     "motif_key": "keap1_etge",
     "pathway": "CRL3-BTB",
-    "window": "AAAAAAAAAAAAAAAAAAADETGER",
+    "window": "WWWWWWWWWWWWWWWWWEETGELLL",
     "ptm_tags": {}
   },
   {
     "key": "seed_keap1_etge_5",
     "motif_key": "keap1_etge",
     "pathway": "CRL3-BTB",
-    "window": "SSSSSSSSSSSSSSSSSSSSDETGE",
+    "window": "EEEEEEEEEEEEEEEEEEEEETGEF",
     "ptm_tags": {}
   },
   {
     "key": "seed_keap1_etge_6",
     "motif_key": "keap1_etge",
     "pathway": "CRL3-BTB",
-    "window": "CCCCCCCCCCCCCCCCEETGESSSS",
+    "window": "QQQQQQQQQQQQQQEETGESSSSSS",
     "ptm_tags": {}
   },
   {
     "key": "seed_keap1_etge_7",
     "motif_key": "keap1_etge",
     "pathway": "CRL3-BTB",
-    "window": "RRRRRRRRRRRRRRRRRRDETGEEE",
+    "window": "HHHHHHHHHHHHHHHHHDETGEFFF",
     "ptm_tags": {}
   },
   {
     "key": "seed_keap1_dlg_0",
     "motif_key": "keap1_dlg",
     "pathway": "CRL3-BTB",
-    "window": "LLLLLLLLLLLLLLLLLLLEDYDLG",
+    "window": "SSSSSSSSSSSSSSSSSSSDLGGGG",
     "ptm_tags": {}
   },
   {
     "key": "seed_keap1_dlg_1",
     "motif_key": "keap1_dlg",
     "pathway": "CRL3-BTB",
-    "window": "GGGGGGGGGGGGGGGGGGGGGGDLG",
+    "window": "SSSSSSSSSSSSSSSSDLGGGGGGG",
     "ptm_tags": {}
   },
   {
     "key": "seed_keap1_dlg_2",
     "motif_key": "keap1_dlg",
     "pathway": "CRL3-BTB",
-    "window": "CCCCCCCCCCCCCCCCCCDLGTTTT",
+    "window": "PPPPPPPPPPPPPPPDVWDLGGGGG",
     "ptm_tags": {}
   },
   {
     "key": "seed_keap1_dlg_3",
     "motif_key": "keap1_dlg",
     "pathway": "CRL3-BTB",
-    "window": "NNNNNNNNNNNNNNNNNNNDLGRRR",
+    "window": "TTTTTTTTTTTTEAIIDLGHHHHHH",
     "ptm_tags": {}
   },
   {
     "key": "seed_keap1_dlg_4",
     "motif_key": "keap1_dlg",
     "pathway": "CRL3-BTB",
-    "window": "DDDDDDDDDDDDDDDDDLGLLLLLL",
+    "window": "CCCCCCCCCCCCCCCERDKDLGCCC",
     "ptm_tags": {}
   },
   {
     "key": "seed_keap1_dlg_5",
     "motif_key": "keap1_dlg",
     "pathway": "CRL3-BTB",
-    "window": "PPPPPPPPPPPPPPPDRPDLGFFFF",
+    "window": "QQQQQQQQQQQQQQQQQQQQQDLGA",
     "ptm_tags": {}
   },
   {
     "key": "seed_keap1_dlg_6",
     "motif_key": "keap1_dlg",
     "pathway": "CRL3-BTB",
-    "window": "PPPPPPPPPPPPPPPPPERCDLGVV",
+    "window": "AAAAAAAAAAAAAAAAAAAADLGEE",
     "ptm_tags": {}
   },
   {
     "key": "seed_keap1_dlg_7",
     "motif_key": "keap1_dlg",
     "pathway": "CRL3-BTB",
-    "window": "TTTTTTTTTTTTTTTTTTTTDLGDD",
+    "window": "SSSSSSSSSSSSSSSSSSSSSDLGK",
     "ptm_tags": {}
   },
   {
     "key": "seed_spop_sbc_0",
     "motif_key": "spop_sbc",
     "pathway": "CRL3-BTB",
-    "window": "SSSSSSSSSSSSSSSSSSSAHSTTK",
+    "window": "CCCCCCCCCCCCCCCCCCCPATSSK",
     "ptm_tags": {}
   },
   {
     "key": "seed_spop_sbc_1",
     "motif_key": "spop_sbc",
     "pathway": "CRL3-BTB",
-    "window": "AAAAAAAAAAAAAAAAAAAAVGTSS",
+    "window": "DDDDDDDDDDDDDDDVPTSTAAAAA",
     "ptm_tags": {}
   },
   {
     "key": "seed_spop_sbc_2",
     "motif_key": "spop_sbc",
     "pathway": "CRL3-BTB",
-    "window": "QQQQQQQQQQQQQQQAVSTSVVVVV",
+    "window": "PPPPPPPPPPPPPPVGTTTLLLLLL",
     "ptm_tags": {}
   },
   {
     "key": "seed_spop_sbc_3",
     "motif_key": "spop_sbc",
     "pathway": "CRL3-BTB",
-    "window": "LLLLLLLLLLLLLLLLAYTTSSSSS",
+    "window": "FFFFFFFFFFFFFFFFVWSTTEEEE",
     "ptm_tags": {}
   },
   {
     "key": "seed_spop_sbc_4",
     "motif_key": "spop_sbc",
     "pathway": "CRL3-BTB",
-    "window": "PPPPPPPPPPPPPPPPPVLSTSDDD",
+    "window": "AAAAAAAAAAAAAAAAATTTCCCCC",
     "ptm_tags": {}
   },
   {
     "key": "seed_spop_sbc_5",
     "motif_key": "spop_sbc",
     "pathway": "CRL3-BTB",
-    "window": "IIIIIIIIIIIIIIVHTSSQQQQQQ",
+    "window": "PPPPPPPPPPPPPPPPPPPPVMSSS",
     "ptm_tags": {}
   },
   {
     "key": "seed_spop_sbc_6",
     "motif_key": "spop_sbc",
     "pathway": "CRL3-BTB",
-    "window": "NNNNNNNNNNNNNNNNNNAMTSSPP",
+    "window": "RRRRRRRRRRRRRRPRTSSGGGGGG",
     "ptm_tags": {}
   },
   {
     "key": "seed_spop_sbc_7",
     "motif_key": "spop_sbc",
     "pathway": "CRL3-BTB",
-    "window": "LLLLLLLLLLLLLLLLVHTSSAAAA",
+    "window": "FFFFFFFFFFFFFFVFSSSNNNNNN",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_ken_0",
     "motif_key": "apc_ken",
     "pathway": "APC/C",
-    "window": "IIIIIIIIIIIIIIIIIKENSSSSS",
+    "window": "DDDDDDDDDDDDDDDDDDDKENLLL",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_ken_1",
     "motif_key": "apc_ken",
     "pathway": "APC/C",
-    "window": "CCCCCCCCCCCCCCCCCKENEEEEE",
+    "window": "LLLLLLLLLLLLLLLLLLLLKENDD",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_ken_2",
     "motif_key": "apc_ken",
     "pathway": "APC/C",
-    "window": "GGGGGGGGGGGGGGGGGGGGGGKEN",
+    "window": "YYYYYYYYYYYYYYYYYYYKENFFF",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_ken_3",
     "motif_key": "apc_ken",
     "pathway": "APC/C",
-    "window": "IIIIIIIIIIIIIIIIKENAAAAAA",
+    "window": "PPPPPPPPPPPPPPPPPPPKENIII",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_ken_4",
     "motif_key": "apc_ken",
     "pathway": "APC/C",
-    "window": "RRRRRRRRRRRRRRRRRRRRKENTT",
+    "window": "SSSSSSSSSSSSSSSSSKENSSSSS",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_ken_5",
     "motif_key": "apc_ken",
     "pathway": "APC/C",
-    "window": "IIIIIIIIIIIIIIIIIIIKENWWW",
+    "window": "LLLLLLLLLLLLLLLLLLLLLLKEN",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_ken_6",
     "motif_key": "apc_ken",
     "pathway": "APC/C",
-    "window": "DDDDDDDDDDDDDDDDDDDKENGGG",
+    "window": "EEEEEEEEEEEEEEEEEEKENTTTT",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_ken_7",
     "motif_key": "apc_ken",
     "pathway": "APC/C",
-    "window": "FFFFFFFFFFFFFFFFFFFFFFKEN",
+    "window": "AAAAAAAAAAAAAAAAAKENNNNNN",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_dbox_0",
     "motif_key": "apc_dbox",
     "pathway": "APC/C",
-    "window": "TTTTTTTTTTTTTTRYGLRAVKKKK",
+    "window": "LLLLLLLLLLLLLLRHELIHIGGGG",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_dbox_1",
     "motif_key": "apc_dbox",
     "pathway": "APC/C",
-    "window": "QQQQQQQQQQQQQQQQQQRRVLTFM",
+    "window": "TTTTTTTTTTTTTTRRALDGVYYYY",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_dbox_2",
     "motif_key": "apc_dbox",
     "pathway": "APC/C",
-    "window": "GGGGGGGGGGGGRYDLVKVCCCCCC",
+    "window": "IIIIIIIIIIIIIIIIIIRYRLSGL",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_dbox_3",
     "motif_key": "apc_dbox",
     "pathway": "APC/C",
-    "window": "HHHHHHHHHHHHHHHHHRSSLASVQ",
+    "window": "NNNNNNNNNNNNNNNNNRRDLEAIP",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_dbox_4",
     "motif_key": "apc_dbox",
     "pathway": "APC/C",
-    "window": "MMMMMMMMMMMMMMMRCILQPMGGG",
+    "window": "PPPPPPPPPPPPPPPPPPRCHLQAM",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_dbox_5",
     "motif_key": "apc_dbox",
     "pathway": "APC/C",
-    "window": "CCCCCCCCCCCCCCCRNCLGYMSSS",
+    "window": "HHHHHHHHHHHHHHHHHRWILLRMF",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_dbox_6",
     "motif_key": "apc_dbox",
     "pathway": "APC/C",
-    "window": "DDDDDDDDDDDDDDDDDDRRPLHPF",
+    "window": "GGGGGGGGGGGGRNHLDALLLLLLL",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_dbox_7",
     "motif_key": "apc_dbox",
     "pathway": "APC/C",
-    "window": "WWWWWWWWWWWWWWWWWRWMLEDMF",
+    "window": "VVVVVVVVVVVVVVVRDTLRTLIII",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_abba_0",
     "motif_key": "apc_abba",
     "pathway": "APC/C",
-    "window": "PPPPPPPPPPPPPPPPLGPHPEDDD",
+    "window": "AAAAAAAAAAAAAAAAVYLFPDYYY",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_abba_1",
     "motif_key": "apc_abba",
     "pathway": "APC/C",
-    "window": "MMMMMMMMMMMMMMMMMMMFKVYDE",
+    "window": "HHHHHHHHHHHHHHHHHFHPFGDMM",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_abba_2",
     "motif_key": "apc_abba",
     "pathway": "APC/C",
-    "window": "VVVVVVVVVVVVVVVVVVVIMLHRE",
+    "window": "SSSSSSSSSSSSSSSSSIPMHYESS",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_abba_3",
     "motif_key": "apc_abba",
     "pathway": "APC/C",
-    "window": "DDDDDDDDDDDDDDDDDLRLFWESS",
+    "window": "KKKKKKKKKKKKKKKKKKKVIVFID",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_abba_4",
     "motif_key": "apc_abba",
     "pathway": "APC/C",
-    "window": "QQQQQQQQQQQQQQLRMHNETTTTT",
+    "window": "QQQQQQQQQQQQQQQQQQQITMYID",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_abba_5",
     "motif_key": "apc_abba",
     "pathway": "APC/C",
-    "window": "AAAAAAAAAAAAAAALNMFGEWWWW",
+    "window": "GGGGGGGGGGGGGGIAIYEDGGGGG",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_abba_6",
     "motif_key": "apc_abba",
     "pathway": "APC/C",
-    "window": "EEEEEEEEEEEEEEEEEEIRVYKDT",
+    "window": "KKKKKKKKKKKKKKKKKKKLCLHLD",
     "ptm_tags": {}
   },
   {
     "key": "seed_apc_abba_7",
     "motif_key": "apc_abba",
     "pathway": "APC/C",
-    "window": "CCCCCCCCCCCCCCCCCCCVDMYYE",
+    "window": "KKKKKKKKKKKKKKVRMYLDGGGGG",
     "ptm_tags": {}
   },
   {
     "key": "seed_ndeg_primary_0",
     "motif_key": "ndeg_primary",
     "pathway": "Arg/N-degron",
-    "window": "KTQCASDSPHCEMGSDIAAMKEPWR",
+    "window": "YKLNKASSLKVEPKCKCARSWNDLA",
     "ptm_tags": {}
   },
   {
     "key": "seed_ndeg_primary_1",
     "motif_key": "ndeg_primary",
     "pathway": "Arg/N-degron",
-    "window": "HKVKKNCMLHPIKALFEKGLLGLIT",
+    "window": "RYERVIPIEWQGERTMQSQDQAASV",
     "ptm_tags": {}
   },
   {
     "key": "seed_ndeg_primary_2",
     "motif_key": "ndeg_primary",
     "pathway": "Arg/N-degron",
-    "window": "HVMVFKNYRCICLIQTGSQTLLIRV",
+    "window": "KRICVKDLAAEENVERIILAMQCVT",
     "ptm_tags": {}
   },
   {
     "key": "seed_ndeg_primary_3",
     "motif_key": "ndeg_primary",
     "pathway": "Arg/N-degron",
-    "window": "IETDQPCIRQLVSHLHLLLNEAHNG",
+    "window": "WLLLYTCAFPLHSQYSCHQDGPQEL",
     "ptm_tags": {}
   },
   {
     "key": "seed_ndeg_primary_4",
     "motif_key": "ndeg_primary",
     "pathway": "Arg/N-degron",
-    "window": "RLQALVCKLPSSGTLCCRSASRIKY",
+    "window": "ITIAIGICMAGHSAAPSGLWRDSNR",
     "ptm_tags": {}
   },
   {
     "key": "seed_ndeg_primary_5",
     "motif_key": "ndeg_primary",
     "pathway": "Arg/N-degron",
-    "window": "YTTALLIETMDKFNEKTIAVAGLLY",
+    "window": "YECALHKPQDNDTLGHEIVIDCEGN",
     "ptm_tags": {}
   },
   {
     "key": "seed_ndeg_primary_6",
     "motif_key": "ndeg_primary",
     "pathway": "Arg/N-degron",
-    "window": "FPPTKWFTDTNVSFELFSYFGAKCI",
+    "window": "HMEHWDRSGSQVEKMVKAMPQFCGC",
     "ptm_tags": {}
   },
   {
     "key": "seed_ndeg_primary_7",
     "motif_key": "ndeg_primary",
     "pathway": "Arg/N-degron",
-    "window": "KTTKNRCQATLNEGHSSEIPHCCDG",
+    "window": "LSRCDSEENKFGHSAVENISVKRKP",
     "ptm_tags": {}
   },
   {
     "key": "seed_cdeg_gly_end_0",
     "motif_key": "cdeg_gly_end",
     "pathway": "DesCEND / C-degron",
-    "window": "QEAECYDDIQIVRQRLLLVECGVLG",
+    "window": "VFDTRGTSVAVTGYFGEMEITMLHG",
     "ptm_tags": {}
   },
   {
     "key": "seed_cdeg_gly_end_1",
     "motif_key": "cdeg_gly_end",
     "pathway": "DesCEND / C-degron",
-    "window": "KIKLQQSPREVLCQATIGYPRPGRG",
+    "window": "ISSTCGVTHLDENEVPTLAVVLDTG",
     "ptm_tags": {}
   },
   {
     "key": "seed_cdeg_gly_end_2",
     "motif_key": "cdeg_gly_end",
     "pathway": "DesCEND / C-degron",
-    "window": "DNQLRPQPLPDHMWLASCFNGTPTG",
+    "window": "QNLGNCSIKAPCVIARKLVLYSQTG",
     "ptm_tags": {}
   },
   {
     "key": "seed_cdeg_gly_end_3",
     "motif_key": "cdeg_gly_end",
     "pathway": "DesCEND / C-degron",
-    "window": "AVYFISIPTGVSASPPAQCAGNDKG",
+    "window": "RFGTYMPVRASEKTVWQGSTISTRG",
     "ptm_tags": {}
   },
   {
     "key": "seed_cdeg_gly_end_4",
     "motif_key": "cdeg_gly_end",
     "pathway": "DesCEND / C-degron",
-    "window": "EHLGTQLTIRMAIDGFDRPLFCDSG",
+    "window": "SEGFKMDCVEMSQPDNACSTAAIHG",
     "ptm_tags": {}
   },
   {
     "key": "seed_cdeg_gly_end_5",
     "motif_key": "cdeg_gly_end",
     "pathway": "DesCEND / C-degron",
-    "window": "GHSLLVTCQLAWRLAATAKPKPLAG",
+    "window": "SIPRVSATYDITCECIEKLVQRVRG",
     "ptm_tags": {}
   },
   {
     "key": "seed_cdeg_gly_end_6",
     "motif_key": "cdeg_gly_end",
     "pathway": "DesCEND / C-degron",
-    "window": "NLVGEIEQDKKKGRVASAASFFGTG",
+    "window": "FTPEPTNMYCQELVHCILTFLSLSG",
     "ptm_tags": {}
   },
   {
     "key": "seed_cdeg_gly_end_7",
     "motif_key": "cdeg_gly_end",
     "pathway": "DesCEND / C-degron",
-    "window": "VCPNLFEIGSCCHEHFNIGDFLLFG",
+    "window": "ESLRAKKFGCVDIPGHDKLLLLFEG",
     "ptm_tags": {}
   },
   {
     "key": "seed_mdm2_p53_0",
     "motif_key": "mdm2_p53",
     "pathway": "MDM2",
-    "window": "RRRRRRRRRRRRRRFTALWQEILLL",
+    "window": "RRRRRRRRRRRRRRFEFIWHCLLLL",
     "ptm_tags": {}
   },
   {
     "key": "seed_mdm2_p53_1",
     "motif_key": "mdm2_p53",
     "pathway": "MDM2",
-    "window": "VVVVVVVVVVVVVVVVFLCLWRGIF",
+    "window": "SSSSSSSSSSSSSFWGMWTWIVVVV",
     "ptm_tags": {}
   },
   {
     "key": "seed_mdm2_p53_2",
     "motif_key": "mdm2_p53",
     "pathway": "MDM2",
-    "window": "GGGGGGGGGGGFNMGWNYIGGGGGG",
+    "window": "MMMMMMMMMMMFTTMWAAVAAAAAA",
     "ptm_tags": {}
   },
   {
     "key": "seed_mdm2_p53_3",
     "motif_key": "mdm2_p53",
     "pathway": "MDM2",
-    "window": "WWWWWWWWWWWWWWWWFRGPWDMVL",
+    "window": "LLLLLLLLLLLFAKYWYPVFFFFFF",
     "ptm_tags": {}
   },
   {
     "key": "seed_mdm2_p53_4",
     "motif_key": "mdm2_p53",
     "pathway": "MDM2",
-    "window": "LLLLLLLLLLLLLLLFKWCWMFLFF",
+    "window": "PPPPPPPPPPPFKENWASVVVVVVV",
     "ptm_tags": {}
   },
   {
     "key": "seed_mdm2_p53_5",
     "motif_key": "mdm2_p53",
     "pathway": "MDM2",
-    "window": "FFFFFFFFFFFFFIAWGAVMMMMMM",
+    "window": "LLLLLLLLLLLLLLFDLDWGALKKK",
     "ptm_tags": {}
   },
   {
     "key": "seed_mdm2_p53_6",
     "motif_key": "mdm2_p53",
     "pathway": "MDM2",
-    "window": "KKKKKKKKKKKFFHGWSYITTTTTT",
+    "window": "GGGGGGGGGGGGGGGFCDWWRGVSS",
     "ptm_tags": {}
   },
   {
     "key": "seed_mdm2_p53_7",
     "motif_key": "mdm2_p53",
     "pathway": "MDM2",
-    "window": "GGGGGGGGGGGGGFSAAWPGIGGGG",
+    "window": "NNNNNNNNNNNNNFFWYWMMLEEEE",
     "ptm_tags": {}
   },
   {
     "key": "seed_nedd4_ppy_0",
     "motif_key": "nedd4_ppy",
     "pathway": "HECT-WW",
-    "window": "CCCCCCCCCCCCCCCCCPPAYIIII",
+    "window": "GGGGGGGGGGGGGGGGPPWYHHHHH",
     "ptm_tags": {}
   },
   {
     "key": "seed_nedd4_ppy_1",
     "motif_key": "nedd4_ppy",
     "pathway": "HECT-WW",
-    "window": "SSSSSSSSSSSSSSSSSSSSPPPYT",
+    "window": "EEEEEEEEEEEEEEEEEEEEPPIYL",
     "ptm_tags": {}
   },
   {
     "key": "seed_nedd4_ppy_2",
     "motif_key": "nedd4_ppy",
     "pathway": "HECT-WW",
-    "window": "LLLLLLLLLLLLLLLLLLLLPPIYK",
+    "window": "LLLLLLLLLLLLLLLLLLLLPPIYN",
     "ptm_tags": {}
   },
   {
     "key": "seed_nedd4_ppy_3",
     "motif_key": "nedd4_ppy",
     "pathway": "HECT-WW",
-    "window": "MMMMMMMMMMMMMMMMMPPAYGGGG",
+    "window": "TTTTTTTTTTTTTTTTTPPAYAAAA",
     "ptm_tags": {}
   },
   {
     "key": "seed_nedd4_ppy_4",
     "motif_key": "nedd4_ppy",
     "pathway": "HECT-WW",
-    "window": "EEEEEEEEEEEEEEEEEEEPPRYVV",
+    "window": "FFFFFFFFFFFFFFFFFFFFPPAYT",
     "ptm_tags": {}
   },
   {
     "key": "seed_nedd4_ppy_5",
     "motif_key": "nedd4_ppy",
     "pathway": "HECT-WW",
-    "window": "KKKKKKKKKKKKKKKKKKKPPFYSS",
+    "window": "QQQQQQQQQQQQQQQQQQQPPDYRR",
     "ptm_tags": {}
   },
   {
     "key": "seed_nedd4_ppy_6",
     "motif_key": "nedd4_ppy",
     "pathway": "HECT-WW",
-    "window": "KKKKKKKKKKKKKKKKKKKKKPPAY",
+    "window": "TTTTTTTTTTTTTTTTTTTTPPNYI",
     "ptm_tags": {}
   },
   {
     "key": "seed_nedd4_ppy_7",
     "motif_key": "nedd4_ppy",
     "pathway": "HECT-WW",
-    "window": "NNNNNNNNNNNNNNNNNNNNPPGYG",
+    "window": "DDDDDDDDDDDDDDDDDPPVYLLLL",
     "ptm_tags": {}
   }
 ]
