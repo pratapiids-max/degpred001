@@ -130,6 +130,11 @@ DEGRON_DB: List[DegronMotif] = [
         location="Internal",
         notes="KEAP1 Kelch latch motif.",
         reference="Tong et al., Mol Cell Biol 2006",
+        synergy_with=("keap1_etge",),
+        synergy_bonus_self=14.0,
+        synergy_bonus_partner=5.0,
+        synergy_label="KEAP1 two-site tether",
+        synergy_label_partner="KEAP1 latch",
     ),
     DegronMotif(
         key="spop_sbc",
@@ -245,6 +250,10 @@ DEGRON_DB: List[DegronMotif] = [
         reference="Ingham et al., Oncogene 2004",
     ),
 ]
+
+PATHWAY_SYNERGY = {
+    "APC/C": {"min_hits": 2, "min_distinct_keys": 2, "bonus": 8.0, "label": "APC/C avidity"},
+}
 
 
 def load_degronopedia_pack(path: str, max_motifs: int = 2000) -> List[DegronMotif]:

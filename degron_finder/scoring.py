@@ -1,10 +1,11 @@
 """Hit scoring, synergy rules, and confidence tiering (pure logic; context objects are duck-typed)."""
 from __future__ import annotations
 
-from typing import TYPE_CHECKING, Any, Dict, List, Optional, Set
+from typing import TYPE_CHECKING, Any, Dict, List, Optional, Set, Tuple
 
-from .knowledge_base import DEGRON_DB
+from .knowledge_base import DEGRON_DB, PATHWAY_SYNERGY
 from .models import DegronHit, DegronMotif, ResidueRecord
+from .structure import STRUCTURAL_CHECKS
 
 if TYPE_CHECKING:
     from .electrostatics import ElectrostaticMapper
@@ -14,6 +15,16 @@ if TYPE_CHECKING:
 # [5] Scorer + G-Loop / Ternary Glue Proximity Guard + Cooperative Pairing
 # --------------------------------------------------------------------------
 MOTIF_BY_KEY: Dict[str, DegronMotif] = {m.key: m for m in DEGRON_DB}
+
+GEOMETRY_CHECK_WEIGHTS: Dict[str, Tuple[float, float]] = {
+    "beta_hairpin_gloop": (24.0, -12.0),
+    "zf_gloop": (22.0, -10.0),
+    "glue_interface_loop": (20.0, -8.0),
+    "amphipathic_helix": (18.0, -10.0),
+    "beta_turn_surface": (16.0, -4.0),
+    "n_terminus": (20.0, -20.0),
+    "c_terminus": (20.0, -20.0),
+}
 
 
 class DegronScorer:
@@ -47,11 +58,7 @@ class DegronScorer:
 
         if ctx:
             hp_ok, hp_info = ctx.check_beta_hairpin_gloop(span_recs)
-            if ctx.obj.upper() == "5HXB" and ctx.chain.upper() == "A":
-                if any(r.resseq == 575 and r.aa == "G" for r in span_recs) or "DKKSGEKSKTRPRFV" in raw_hit["matched_seq"]:
-                    m = MOTIF_BY_KEY["gloop_bhp"]
-                    metrics["gspt1_g575_gloop"] = True
-            elif m.key == "glue_non_gloop" and hp_ok and any(r.aa == "G" for r in span_recs):
+            if m.key == "glue_non_gloop" and hp_ok and any(r.aa == "G" for r in span_recs):
                 m = MOTIF_BY_KEY["gloop_bhp"]
                 metrics["reclassified_to_gloop_bhp"] = True
                 metrics.update(hp_info)
@@ -105,34 +112,12 @@ class DegronScorer:
 
         w_geom = 0.0
         chk = m.structural_check
-        if chk == "beta_hairpin_gloop":
-            ok, info = ctx.check_beta_hairpin_gloop(span_recs)
+        method_name = STRUCTURAL_CHECKS.get(chk or "")
+        if method_name is not None:
+            ok, info = getattr(ctx, method_name)(span_recs)
             metrics.update(info)
-            w_geom = 24.0 if ok else -12.0
-        elif chk == "zf_gloop":
-            ok, info = ctx.check_zf_gloop(span_recs)
-            metrics.update(info)
-            w_geom = 22.0 if ok else -10.0
-        elif chk == "glue_interface_loop":
-            ok, info = ctx.check_glue_interface_loop(span_recs)
-            metrics.update(info)
-            w_geom = 20.0 if ok else -8.0
-        elif chk == "amphipathic_helix":
-            ok, info = ctx.check_amphipathic_helix(span_recs)
-            metrics.update(info)
-            w_geom = 18.0 if ok else -10.0
-        elif chk == "beta_turn_surface":
-            ok, info = ctx.check_beta_turn(span_recs)
-            metrics.update(info)
-            w_geom = 16.0 if ok else -4.0
-        elif chk == "n_terminus":
-            ok, info = ctx.check_terminus(span_recs, "n")
-            metrics.update(info)
-            w_geom = 20.0 if ok else -20.0
-        elif chk == "c_terminus":
-            ok, info = ctx.check_terminus(span_recs, "c")
-            metrics.update(info)
-            w_geom = 20.0 if ok else -20.0
+            w_pass, w_fail = GEOMETRY_CHECK_WEIGHTS.get(chk or "", (0.0, 0.0))
+            w_geom = w_pass if ok else w_fail
         elif chk == "surface_idr":
             w_geom = 10.0 if (sasa >= 0.30 and flex >= 0.45) else 0.0
 
@@ -201,19 +186,30 @@ class DegronScorer:
             by_chain.setdefault(h.chain, []).append(h)
 
         for chain_hits in by_chain.values():
-            etges = [h for h in chain_hits if h.motif.key == "keap1_etge"]
-            dlgs = [h for h in chain_hits if h.motif.key == "keap1_dlg"]
-            for dlg in dlgs:
-                for etge in etges:
-                    if 3 <= abs(etge.start_idx - dlg.start_idx) <= 180:
-                        self._add_synergy(dlg, 14.0, f"ETGE@{etge.span_label} (KEAP1 two-site tether)")
-                        self._add_synergy(etge, 5.0, f"DLG@{dlg.span_label} (KEAP1 latch)")
+            for hit in chain_hits:
+                for partner in chain_hits:
+                    if partner is hit or partner.motif.key not in hit.motif.synergy_with:
+                        continue
+                    dist = abs(partner.start_idx - hit.start_idx)
+                    lo, hi = hit.motif.synergy_distance
+                    if lo <= dist <= hi:
+                        self._add_synergy(
+                            hit,
+                            hit.motif.synergy_bonus_self,
+                            f"{partner.motif.key}@{partner.span_label} ({hit.motif.synergy_label})",
+                        )
+                        self._add_synergy(
+                            partner,
+                            hit.motif.synergy_bonus_partner,
+                            f"{hit.motif.key}@{hit.span_label} ({hit.motif.synergy_label_partner})",
+                        )
 
-            apcs = [h for h in chain_hits if h.motif.pathway == "APC/C"]
-            if len(apcs) >= 2 and len({h.motif.key for h in apcs}) >= 2:
-                for h in apcs:
-                    others = [f"{o.motif.key}@{o.span_label}" for o in apcs if o is not h]
-                    self._add_synergy(h, 8.0, f"APC/C avidity with {', '.join(others[:3])}")
+            for pathway, rule in PATHWAY_SYNERGY.items():
+                ph = [h for h in chain_hits if h.motif.pathway == pathway]
+                if len(ph) >= rule["min_hits"] and len({h.motif.key for h in ph}) >= rule["min_distinct_keys"]:
+                    for h in ph:
+                        others = [f"{o.motif.key}@{o.span_label}" for o in ph if o is not h]
+                        self._add_synergy(h, rule["bonus"], f"{rule['label']} with {', '.join(others[:3])}")
 
         hits.sort(key=lambda h: h.total_score, reverse=True)
         return hits
