@@ -55,6 +55,12 @@ class DegronMotif:
     crl_substrate_pct: Optional[float] = None
     notes: str = ""
     reference: str = ""
+    synergy_with: Tuple[str, ...] = ()
+    synergy_distance: Tuple[float, float] = (3.0, 180.0)
+    synergy_bonus_self: float = 0.0
+    synergy_bonus_partner: float = 0.0
+    synergy_label: str = ""
+    synergy_label_partner: str = ""
 
 
 @dataclass

@@ -10,7 +10,7 @@ _DIALOG_SINGLETON: Optional[Any] = None
 
 
 def degron_finder_v8(app=None):
-    """Step 8a: Launch or focus Degron Finder v8 inside PyMOL."""
+    """Step 8a: Launch or focus Degron Finder inside PyMOL."""
     global _DIALOG_SINGLETON
     from PyQt5 import QtWidgets
 
@@ -23,15 +23,15 @@ def degron_finder_v8(app=None):
 
 
 def degron_finder(app=None):
-    """Backward-compatible alias for Degron Finder v8."""
+    """Backward-compatible alias for Degron Finder."""
     return degron_finder_v8(app=app)
 
 
 def __init_plugin__(app=None) -> None:
-    """Step 8c: Register Degron Finder v8 in PyMOL's Plugin menu."""
+    """Step 8c: Register Degron Finder in PyMOL's Plugin menu."""
     from pymol.plugins import addmenuitemqt
 
-    addmenuitemqt("Degron Finder v8", lambda: degron_finder_v8(app=app))
+    addmenuitemqt("Degron Finder", lambda: degron_finder_v8(app=app))
 
 
 __init__ = __init_plugin__

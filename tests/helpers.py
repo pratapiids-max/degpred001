@@ -60,6 +60,12 @@ class FakeStructuralContext:
     def check_terminus(self, span_recs, which):
         return True, {"terminus": which}
 
+    def check_terminus_n(self, span_recs):
+        return self.check_terminus(span_recs, "n")
+
+    def check_terminus_c(self, span_recs):
+        return self.check_terminus(span_recs, "c")
+
     def span_sasa(self, span_recs):
         return 0.6
 

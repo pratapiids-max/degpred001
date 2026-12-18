@@ -6,6 +6,7 @@ import json
 from dataclasses import asdict
 from typing import Dict, List, Set
 
+from . import __version__
 from .electrostatics import ElectrostaticMapper
 from .knowledge_base import DEGRON_DB, load_degronopedia_pack
 from .models import DegronHit, DegronMotif
@@ -17,7 +18,7 @@ from .visualization import DegronVisualizer
 # [7] Interactive PyMOL Dialog (PyQt5)
 # --------------------------------------------------------------------------
 class DegronQtDialog:
-    """Step 7a: PyQt5 dialog for PyMOL v8 with safe QWidget parent handling."""
+    """Step 7a: PyQt5 dialog for PyMOL with safe QWidget parent handling."""
 
     def __init__(self, parent=None):
         from PyQt5 import QtCore, QtWidgets
@@ -35,7 +36,7 @@ class DegronQtDialog:
 
         qt_parent = parent if isinstance(parent, QtWidgets.QWidget) else None
         self.dialog = QtWidgets.QDialog(qt_parent)
-        self.dialog.setWindowTitle("Degron Finder v8 — Electrostatic & Structural Degrome Engine")
+        self.dialog.setWindowTitle(f"Degron Finder — Electrostatic & Structural Degron Engine ({__version__})")
         self.dialog.resize(1220, 720)
         self.dialog.setAttribute(QtCore.Qt.WA_DeleteOnClose, False)
         self._build_ui()

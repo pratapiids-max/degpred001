@@ -263,7 +263,7 @@ class StructuralContext:
         if not gly_recs:
             return False, {"reason": "no_glycine"}
 
-        g_rec = next((r for r in gly_recs if r.resseq in (575, 40)), gly_recs[len(gly_recs) // 2])
+        g_rec = gly_recs[len(gly_recs) // 2]
         idx = g_rec.seq_idx
         ss_center = self._ss_by_idx.get(idx, "L")
         up_strands = [self.records[i] for i in range(max(0, idx - 8), idx) if self._ss_by_idx.get(i) in ("S", "H")]
@@ -277,13 +277,9 @@ class StructuralContext:
                     min_strand_dist = dist
 
         iface = self.check_complex_interface(span_recs)
-        is_known_gloop_apex = (
-            (self.obj.upper() == "5HXB" and self.chain.upper() == "A" and g_rec.resseq == 575)
-            or (g_rec.resseq == 40 and g_rec.aa == "G")
-        )
         hairpin_by_geom = (len(up_strands) >= 1 and len(dn_strands) >= 1 and min_strand_dist <= 11.5)
         turn_near_complex = (ss_center in ("L", "T", "S")) and (iface["near_glue_ligand"] or iface["near_crbn_or_partner"])
-        passed = is_known_gloop_apex or ((ss_center in ("L", "T", "S")) and (hairpin_by_geom or turn_near_complex))
+        passed = (ss_center in ("L", "T", "S")) and (hairpin_by_geom or turn_near_complex)
         return passed, {
             "gly_resi": g_rec.resi,
             "center_ss": ss_center,
@@ -323,6 +319,12 @@ class StructuralContext:
         offset = (len(self.records) - 1) - span_recs[-1].seq_idx
         return (self.records[-1].is_chain_cterm and offset <= 2), {"terminal_offset": offset}
 
+    def check_terminus_n(self, span_recs: List[ResidueRecord]) -> Tuple[bool, Dict[str, Any]]:
+        return self.check_terminus(span_recs, "n")
+
+    def check_terminus_c(self, span_recs: List[ResidueRecord]) -> Tuple[bool, Dict[str, Any]]:
+        return self.check_terminus(span_recs, "c")
+
     def find_ubiquitination_lysines(
         self,
         span_recs: List[ResidueRecord],
@@ -347,3 +349,14 @@ class StructuralContext:
                 candidates.append((d, f"K{r.resi}({d:.1f}A)"))
         candidates.sort(key=lambda x: x[0])
         return [label for _, label in candidates[:6]]
+
+
+STRUCTURAL_CHECKS: Dict[str, str] = {
+    "beta_hairpin_gloop": "check_beta_hairpin_gloop",
+    "zf_gloop": "check_zf_gloop",
+    "glue_interface_loop": "check_glue_interface_loop",
+    "amphipathic_helix": "check_amphipathic_helix",
+    "beta_turn_surface": "check_beta_turn",
+    "n_terminus": "check_terminus_n",
+    "c_terminus": "check_terminus_c",
+}
