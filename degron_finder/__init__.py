@@ -12,6 +12,7 @@ from .evaluation import average_precision, roc_auc
 from .knowledge_base import DEGRON_DB, load_degronopedia_pack
 from .models import DegronHit, DegronMotif, ResidueRecord
 from .pipeline import run_scan, scan_degrons_cli, scan_degrons_v8
+from .neo import diff_degrons, neo_degron_report, apply_mutations
 from .scanning import AA3_TO_1, SequenceScanner, decode_residue, load_ptms_from_file
 from .scoring import DegronScorer
 from .calibration import CalibratedScorer, FeatureExtractor, LogisticModel
@@ -32,6 +33,9 @@ __all__ = [
     "FeatureExtractor",
     "LogisticModel",
     "ResidueRecord",
+    "apply_mutations",
+    "diff_degrons",
+    "neo_degron_report",
     "SequenceScanner",
     "__version__",
     "average_precision",
