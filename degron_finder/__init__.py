@@ -12,6 +12,7 @@ from .evaluation import average_precision, roc_auc
 from .knowledge_base import DEGRON_DB, load_degronopedia_pack
 from .models import DegronHit, DegronMotif, ResidueRecord
 from .pipeline import run_scan, scan_degrons_cli, scan_degrons_v8
+from .annotations import annotate_object, fetch_ptm_map, merge_ptm_maps, pdb_to_uniprot
 from .scanning import AA3_TO_1, SequenceScanner, decode_residue, load_ptms_from_file
 from .scoring import DegronScorer
 from .calibration import CalibratedScorer, FeatureExtractor, LogisticModel
@@ -28,6 +29,10 @@ __all__ = [
     "DegronMotif",
     "DegronScorer",
     "DxGrid",
+    "annotate_object",
+    "fetch_ptm_map",
+    "merge_ptm_maps",
+    "pdb_to_uniprot",
     "ElectrostaticMapper",
     "FeatureExtractor",
     "LogisticModel",
