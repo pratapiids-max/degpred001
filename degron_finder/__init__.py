@@ -8,16 +8,19 @@ from __future__ import annotations
 
 from .config import DEFAULT_APBS_EXE, DEFAULT_PDB2PQR_EXE, resolve_binary
 from .electrostatics import DxGrid, ElectrostaticMapper
+from .evaluation import average_precision, roc_auc
 from .knowledge_base import DEGRON_DB, load_degronopedia_pack
 from .models import DegronHit, DegronMotif, ResidueRecord
 from .pipeline import run_scan, scan_degrons_cli, scan_degrons_v8
 from .scanning import AA3_TO_1, SequenceScanner, decode_residue, load_ptms_from_file
 from .scoring import DegronScorer
+from .calibration import CalibratedScorer, FeatureExtractor, LogisticModel
 
 __version__ = "12.0.0"
 
 __all__ = [
     "AA3_TO_1",
+    "CalibratedScorer",
     "DEGRON_DB",
     "DEFAULT_APBS_EXE",
     "DEFAULT_PDB2PQR_EXE",
@@ -26,13 +29,17 @@ __all__ = [
     "DegronScorer",
     "DxGrid",
     "ElectrostaticMapper",
+    "FeatureExtractor",
+    "LogisticModel",
     "ResidueRecord",
     "SequenceScanner",
     "__version__",
+    "average_precision",
     "decode_residue",
     "load_degronopedia_pack",
     "load_ptms_from_file",
     "resolve_binary",
+    "roc_auc",
     "run_scan",
     "scan_degrons_cli",
     "scan_degrons_v8",

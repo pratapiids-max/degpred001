@@ -1,0 +1,1008 @@
+[
+  {
+    "key": "seed_gloop_zf_0",
+    "motif_key": "gloop_zf",
+    "pathway": "CRL4-CRBN",
+    "window": "EEEEEEEEEEEEEEEEEEECNCCGL",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_gloop_zf_1",
+    "motif_key": "gloop_zf",
+    "pathway": "CRL4-CRBN",
+    "window": "HHHHHHHHHHHHHHHHHHCLGCGCC",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_gloop_zf_2",
+    "motif_key": "gloop_zf",
+    "pathway": "CRL4-CRBN",
+    "window": "FFFFFFFFFFFFFFFFCTYCGQQQQ",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_gloop_zf_3",
+    "motif_key": "gloop_zf",
+    "pathway": "CRL4-CRBN",
+    "window": "AAAAAAAAAAAAAAAAACLSCGKKK",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_gloop_zf_4",
+    "motif_key": "gloop_zf",
+    "pathway": "CRL4-CRBN",
+    "window": "TTTTTTTTTTTTTTCWNCGGGGGGG",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_gloop_zf_5",
+    "motif_key": "gloop_zf",
+    "pathway": "CRL4-CRBN",
+    "window": "DDDDDDDDDDDDDDDDDDDCCACGK",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_gloop_zf_6",
+    "motif_key": "gloop_zf",
+    "pathway": "CRL4-CRBN",
+    "window": "CCCCCCCCCCCCCCCCCCDLCGPPP",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_gloop_zf_7",
+    "motif_key": "gloop_zf",
+    "pathway": "CRL4-CRBN",
+    "window": "TTTTTTTTTTTTTTTTTTTTCEECG",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_gloop_bhp_0",
+    "motif_key": "gloop_bhp",
+    "pathway": "CRL4-CRBN",
+    "window": "PPPPPPPPPPPPPPPPPPGKCCCCC",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_gloop_bhp_1",
+    "motif_key": "gloop_bhp",
+    "pathway": "CRL4-CRBN",
+    "window": "VVVVVVVVVVVVVVVVVVVVVVGVI",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_gloop_bhp_2",
+    "motif_key": "gloop_bhp",
+    "pathway": "CRL4-CRBN",
+    "window": "QQQQQQQQQQQQQQQQQQQQGKMRR",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_gloop_bhp_3",
+    "motif_key": "gloop_bhp",
+    "pathway": "CRL4-CRBN",
+    "window": "VVVVVVVVVVVVVVVVVVVVVGLLL",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_gloop_bhp_4",
+    "motif_key": "gloop_bhp",
+    "pathway": "CRL4-CRBN",
+    "window": "YYYYYYYYYYYYYYYYYYYYYCGLE",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_gloop_bhp_5",
+    "motif_key": "gloop_bhp",
+    "pathway": "CRL4-CRBN",
+    "window": "KKKKKKKKKKKKKKKKKKKKKKKWG",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_gloop_bhp_6",
+    "motif_key": "gloop_bhp",
+    "pathway": "CRL4-CRBN",
+    "window": "DDDDDDDDDDDDDDDDDDNGNNNNN",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_gloop_bhp_7",
+    "motif_key": "gloop_bhp",
+    "pathway": "CRL4-CRBN",
+    "window": "NNNNNNNNNNNNNNNNNNNNWGGID",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_glue_non_gloop_0",
+    "motif_key": "glue_non_gloop",
+    "pathway": "CRL4-CRBN",
+    "window": "TTTTTTTTTTTTTTTTTTTTGNIQR",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_glue_non_gloop_1",
+    "motif_key": "glue_non_gloop",
+    "pathway": "CRL4-CRBN",
+    "window": "HHHHHHHHHHHHHHHHHHHHNVSRT",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_glue_non_gloop_2",
+    "motif_key": "glue_non_gloop",
+    "pathway": "CRL4-CRBN",
+    "window": "NNNNNNNNNNNNNNNNNNNNATVNE",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_glue_non_gloop_3",
+    "motif_key": "glue_non_gloop",
+    "pathway": "CRL4-CRBN",
+    "window": "IIIIIIIIIIIIIIQKPNDGGGGGG",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_glue_non_gloop_4",
+    "motif_key": "glue_non_gloop",
+    "pathway": "CRL4-CRBN",
+    "window": "NNNNNNNNNNNNNNNNPPQNFFFFF",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_glue_non_gloop_5",
+    "motif_key": "glue_non_gloop",
+    "pathway": "CRL4-CRBN",
+    "window": "TTTTTTTTTTTTTTTTTTSKTFTSS",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_glue_non_gloop_6",
+    "motif_key": "glue_non_gloop",
+    "pathway": "CRL4-CRBN",
+    "window": "CCCCCCCCCCCCCCTYPSNPPPPPP",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_glue_non_gloop_7",
+    "motif_key": "glue_non_gloop",
+    "pathway": "CRL4-CRBN",
+    "window": "SSSSSSSSSSSSSSSSSSSGTKTTT",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_phos_btrcp_0",
+    "motif_key": "phos_btrcp",
+    "pathway": "CRL1-SCF",
+    "window": "TTTTTTTTTTTTTTTTTTDSGCAPT",
+    "ptm_tags": {
+      "PHOSPHO": [
+        "20",
+        "25"
+      ]
+    }
+  },
+  {
+    "key": "seed_phos_btrcp_1",
+    "motif_key": "phos_btrcp",
+    "pathway": "CRL1-SCF",
+    "window": "SSSSSSSSSSSSSDTGEYDIIIIII",
+    "ptm_tags": {
+      "PHOSPHO": [
+        "15",
+        "18"
+      ]
+    }
+  },
+  {
+    "key": "seed_phos_btrcp_2",
+    "motif_key": "phos_btrcp",
+    "pathway": "CRL1-SCF",
+    "window": "CCCCCCCCCCCCCCGSGHTTKKKKK",
+    "ptm_tags": {
+      "PHOSPHO": [
+        "16",
+        "19",
+        "20"
+      ]
+    }
+  },
+  {
+    "key": "seed_phos_btrcp_3",
+    "motif_key": "phos_btrcp",
+    "pathway": "CRL1-SCF",
+    "window": "VVVVVVVVVVVVVDTGILLELLLLL",
+    "ptm_tags": {
+      "PHOSPHO": [
+        "15"
+      ]
+    }
+  },
+  {
+    "key": "seed_phos_btrcp_4",
+    "motif_key": "phos_btrcp",
+    "pathway": "CRL1-SCF",
+    "window": "SSSSSSSSSSSSSSSSGPHTTTTTT",
+    "ptm_tags": {
+      "PHOSPHO": [
+        "15",
+        "16",
+        "20"
+      ]
+    }
+  },
+  {
+    "key": "seed_phos_btrcp_5",
+    "motif_key": "phos_btrcp",
+    "pathway": "CRL1-SCF",
+    "window": "VVVVVVVVVVVVVVVVVVGSGLSID",
+    "ptm_tags": {
+      "PHOSPHO": [
+        "20",
+        "23"
+      ]
+    }
+  },
+  {
+    "key": "seed_phos_btrcp_6",
+    "motif_key": "phos_btrcp",
+    "pathway": "CRL1-SCF",
+    "window": "AAAAAAAAAAAAAASTGVFDECCCC",
+    "ptm_tags": {
+      "PHOSPHO": [
+        "15",
+        "16"
+      ]
+    }
+  },
+  {
+    "key": "seed_phos_btrcp_7",
+    "motif_key": "phos_btrcp",
+    "pathway": "CRL1-SCF",
+    "window": "SSSSSSSSSSSSSSSDTGHGSDCCC",
+    "ptm_tags": {
+      "PHOSPHO": [
+        "17",
+        "21"
+      ]
+    }
+  },
+  {
+    "key": "seed_phos_fbxw7_0",
+    "motif_key": "phos_fbxw7",
+    "pathway": "CRL1-SCF",
+    "window": "RRRRRRRRRRRRRRRRRRRRPPSPT",
+    "ptm_tags": {
+      "PHOSPHO": [
+        "23",
+        "25"
+      ]
+    }
+  },
+  {
+    "key": "seed_phos_fbxw7_1",
+    "motif_key": "phos_fbxw7",
+    "pathway": "CRL1-SCF",
+    "window": "VVVVVVVVVVVVVVVVVVVVVTPDV",
+    "ptm_tags": {
+      "PHOSPHO": [
+        "22"
+      ]
+    }
+  },
+  {
+    "key": "seed_phos_fbxw7_2",
+    "motif_key": "phos_fbxw7",
+    "pathway": "CRL1-SCF",
+    "window": "RRRRRRRRRRRRRRRLLTPDQSAAA",
+    "ptm_tags": {
+      "PHOSPHO": [
+        "18",
+        "22"
+      ]
+    }
+  },
+  {
+    "key": "seed_phos_fbxw7_3",
+    "motif_key": "phos_fbxw7",
+    "pathway": "CRL1-SCF",
+    "window": "FFFFFFFFFFFFFFFFVLSPLELLL",
+    "ptm_tags": {
+      "PHOSPHO": [
+        "19"
+      ]
+    }
+  },
+  {
+    "key": "seed_phos_fbxw7_4",
+    "motif_key": "phos_fbxw7",
+    "pathway": "CRL1-SCF",
+    "window": "GGGGGGGGGGGGGGGPVSPSEGGGG",
+    "ptm_tags": {
+      "PHOSPHO": [
+        "18",
+        "20"
+      ]
+    }
+  },
+  {
+    "key": "seed_phos_fbxw7_5",
+    "motif_key": "phos_fbxw7",
+    "pathway": "CRL1-SCF",
+    "window": "HHHHHHHHHHHHHILTPRDDIIIII",
+    "ptm_tags": {
+      "PHOSPHO": [
+        "16"
+      ]
+    }
+  },
+  {
+    "key": "seed_phos_fbxw7_6",
+    "motif_key": "phos_fbxw7",
+    "pathway": "CRL1-SCF",
+    "window": "KKKKKKKKKKKKKKKKKKIVSPWQE",
+    "ptm_tags": {
+      "PHOSPHO": [
+        "21"
+      ]
+    }
+  },
+  {
+    "key": "seed_phos_fbxw7_7",
+    "motif_key": "phos_fbxw7",
+    "pathway": "CRL1-SCF",
+    "window": "EEEEEEEEEEEEEEVITPLGTPPPP",
+    "ptm_tags": {
+      "PHOSPHO": [
+        "17",
+        "21"
+      ]
+    }
+  },
+  {
+    "key": "seed_vhl_hyp_0",
+    "motif_key": "vhl_hyp",
+    "pathway": "CRL2-VHL",
+    "window": "VVVVVVVVVVVVVVLSSLAPAAAAA",
+    "ptm_tags": {
+      "HYDROXY": [
+        "20"
+      ]
+    }
+  },
+  {
+    "key": "seed_vhl_hyp_1",
+    "motif_key": "vhl_hyp",
+    "pathway": "CRL2-VHL",
+    "window": "VVVVVVVVVVVVVVVVVVLLTLAPS",
+    "ptm_tags": {
+      "HYDROXY": [
+        "24"
+      ]
+    }
+  },
+  {
+    "key": "seed_vhl_hyp_2",
+    "motif_key": "vhl_hyp",
+    "pathway": "CRL2-VHL",
+    "window": "FFFFFFFFFFFFFFFFFFLTDLAPV",
+    "ptm_tags": {
+      "HYDROXY": [
+        "24"
+      ]
+    }
+  },
+  {
+    "key": "seed_vhl_hyp_3",
+    "motif_key": "vhl_hyp",
+    "pathway": "CRL2-VHL",
+    "window": "VVVVVVVVVVVVVVVVVVLFTLAPK",
+    "ptm_tags": {
+      "HYDROXY": [
+        "24"
+      ]
+    }
+  },
+  {
+    "key": "seed_vhl_hyp_4",
+    "motif_key": "vhl_hyp",
+    "pathway": "CRL2-VHL",
+    "window": "QQQQQQQQQQQQQQQQQQLEHLAPR",
+    "ptm_tags": {
+      "HYDROXY": [
+        "24"
+      ]
+    }
+  },
+  {
+    "key": "seed_vhl_hyp_5",
+    "motif_key": "vhl_hyp",
+    "pathway": "CRL2-VHL",
+    "window": "PPPPPPPPPPPPPLHRLAPFFFFFF",
+    "ptm_tags": {
+      "HYDROXY": [
+        "19"
+      ]
+    }
+  },
+  {
+    "key": "seed_vhl_hyp_6",
+    "motif_key": "vhl_hyp",
+    "pathway": "CRL2-VHL",
+    "window": "PPPPPPPPPPPPPPPPLIPLAPTTT",
+    "ptm_tags": {
+      "HYDROXY": [
+        "19",
+        "22"
+      ]
+    }
+  },
+  {
+    "key": "seed_vhl_hyp_7",
+    "motif_key": "vhl_hyp",
+    "pathway": "CRL2-VHL",
+    "window": "CCCCCCCCCCCCCCLAALAPVVVVV",
+    "ptm_tags": {
+      "HYDROXY": [
+        "20"
+      ]
+    }
+  },
+  {
+    "key": "seed_keap1_etge_0",
+    "motif_key": "keap1_etge",
+    "pathway": "CRL3-BTB",
+    "window": "SSSSSSSSSSSSSSSSSSEETGEEE",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_keap1_etge_1",
+    "motif_key": "keap1_etge",
+    "pathway": "CRL3-BTB",
+    "window": "TTTTTTTTTTTTTTTTTTTTEETGE",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_keap1_etge_2",
+    "motif_key": "keap1_etge",
+    "pathway": "CRL3-BTB",
+    "window": "EEEEEEEEEEEEEEEETGELLLLLL",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_keap1_etge_3",
+    "motif_key": "keap1_etge",
+    "pathway": "CRL3-BTB",
+    "window": "GGGGGGGGGGGGGGGDETGEAAAAA",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_keap1_etge_4",
+    "motif_key": "keap1_etge",
+    "pathway": "CRL3-BTB",
+    "window": "AAAAAAAAAAAAAAAAAAADETGER",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_keap1_etge_5",
+    "motif_key": "keap1_etge",
+    "pathway": "CRL3-BTB",
+    "window": "SSSSSSSSSSSSSSSSSSSSDETGE",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_keap1_etge_6",
+    "motif_key": "keap1_etge",
+    "pathway": "CRL3-BTB",
+    "window": "CCCCCCCCCCCCCCCCEETGESSSS",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_keap1_etge_7",
+    "motif_key": "keap1_etge",
+    "pathway": "CRL3-BTB",
+    "window": "RRRRRRRRRRRRRRRRRRDETGEEE",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_keap1_dlg_0",
+    "motif_key": "keap1_dlg",
+    "pathway": "CRL3-BTB",
+    "window": "LLLLLLLLLLLLLLLLLLLEDYDLG",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_keap1_dlg_1",
+    "motif_key": "keap1_dlg",
+    "pathway": "CRL3-BTB",
+    "window": "GGGGGGGGGGGGGGGGGGGGGGDLG",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_keap1_dlg_2",
+    "motif_key": "keap1_dlg",
+    "pathway": "CRL3-BTB",
+    "window": "CCCCCCCCCCCCCCCCCCDLGTTTT",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_keap1_dlg_3",
+    "motif_key": "keap1_dlg",
+    "pathway": "CRL3-BTB",
+    "window": "NNNNNNNNNNNNNNNNNNNDLGRRR",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_keap1_dlg_4",
+    "motif_key": "keap1_dlg",
+    "pathway": "CRL3-BTB",
+    "window": "DDDDDDDDDDDDDDDDDLGLLLLLL",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_keap1_dlg_5",
+    "motif_key": "keap1_dlg",
+    "pathway": "CRL3-BTB",
+    "window": "PPPPPPPPPPPPPPPDRPDLGFFFF",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_keap1_dlg_6",
+    "motif_key": "keap1_dlg",
+    "pathway": "CRL3-BTB",
+    "window": "PPPPPPPPPPPPPPPPPERCDLGVV",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_keap1_dlg_7",
+    "motif_key": "keap1_dlg",
+    "pathway": "CRL3-BTB",
+    "window": "TTTTTTTTTTTTTTTTTTTTDLGDD",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_spop_sbc_0",
+    "motif_key": "spop_sbc",
+    "pathway": "CRL3-BTB",
+    "window": "SSSSSSSSSSSSSSSSSSSAHSTTK",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_spop_sbc_1",
+    "motif_key": "spop_sbc",
+    "pathway": "CRL3-BTB",
+    "window": "AAAAAAAAAAAAAAAAAAAAVGTSS",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_spop_sbc_2",
+    "motif_key": "spop_sbc",
+    "pathway": "CRL3-BTB",
+    "window": "QQQQQQQQQQQQQQQAVSTSVVVVV",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_spop_sbc_3",
+    "motif_key": "spop_sbc",
+    "pathway": "CRL3-BTB",
+    "window": "LLLLLLLLLLLLLLLLAYTTSSSSS",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_spop_sbc_4",
+    "motif_key": "spop_sbc",
+    "pathway": "CRL3-BTB",
+    "window": "PPPPPPPPPPPPPPPPPVLSTSDDD",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_spop_sbc_5",
+    "motif_key": "spop_sbc",
+    "pathway": "CRL3-BTB",
+    "window": "IIIIIIIIIIIIIIVHTSSQQQQQQ",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_spop_sbc_6",
+    "motif_key": "spop_sbc",
+    "pathway": "CRL3-BTB",
+    "window": "NNNNNNNNNNNNNNNNNNAMTSSPP",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_spop_sbc_7",
+    "motif_key": "spop_sbc",
+    "pathway": "CRL3-BTB",
+    "window": "LLLLLLLLLLLLLLLLVHTSSAAAA",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_ken_0",
+    "motif_key": "apc_ken",
+    "pathway": "APC/C",
+    "window": "IIIIIIIIIIIIIIIIIKENSSSSS",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_ken_1",
+    "motif_key": "apc_ken",
+    "pathway": "APC/C",
+    "window": "CCCCCCCCCCCCCCCCCKENEEEEE",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_ken_2",
+    "motif_key": "apc_ken",
+    "pathway": "APC/C",
+    "window": "GGGGGGGGGGGGGGGGGGGGGGKEN",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_ken_3",
+    "motif_key": "apc_ken",
+    "pathway": "APC/C",
+    "window": "IIIIIIIIIIIIIIIIKENAAAAAA",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_ken_4",
+    "motif_key": "apc_ken",
+    "pathway": "APC/C",
+    "window": "RRRRRRRRRRRRRRRRRRRRKENTT",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_ken_5",
+    "motif_key": "apc_ken",
+    "pathway": "APC/C",
+    "window": "IIIIIIIIIIIIIIIIIIIKENWWW",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_ken_6",
+    "motif_key": "apc_ken",
+    "pathway": "APC/C",
+    "window": "DDDDDDDDDDDDDDDDDDDKENGGG",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_ken_7",
+    "motif_key": "apc_ken",
+    "pathway": "APC/C",
+    "window": "FFFFFFFFFFFFFFFFFFFFFFKEN",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_dbox_0",
+    "motif_key": "apc_dbox",
+    "pathway": "APC/C",
+    "window": "TTTTTTTTTTTTTTRYGLRAVKKKK",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_dbox_1",
+    "motif_key": "apc_dbox",
+    "pathway": "APC/C",
+    "window": "QQQQQQQQQQQQQQQQQQRRVLTFM",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_dbox_2",
+    "motif_key": "apc_dbox",
+    "pathway": "APC/C",
+    "window": "GGGGGGGGGGGGRYDLVKVCCCCCC",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_dbox_3",
+    "motif_key": "apc_dbox",
+    "pathway": "APC/C",
+    "window": "HHHHHHHHHHHHHHHHHRSSLASVQ",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_dbox_4",
+    "motif_key": "apc_dbox",
+    "pathway": "APC/C",
+    "window": "MMMMMMMMMMMMMMMRCILQPMGGG",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_dbox_5",
+    "motif_key": "apc_dbox",
+    "pathway": "APC/C",
+    "window": "CCCCCCCCCCCCCCCRNCLGYMSSS",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_dbox_6",
+    "motif_key": "apc_dbox",
+    "pathway": "APC/C",
+    "window": "DDDDDDDDDDDDDDDDDDRRPLHPF",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_dbox_7",
+    "motif_key": "apc_dbox",
+    "pathway": "APC/C",
+    "window": "WWWWWWWWWWWWWWWWWRWMLEDMF",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_abba_0",
+    "motif_key": "apc_abba",
+    "pathway": "APC/C",
+    "window": "PPPPPPPPPPPPPPPPLGPHPEDDD",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_abba_1",
+    "motif_key": "apc_abba",
+    "pathway": "APC/C",
+    "window": "MMMMMMMMMMMMMMMMMMMFKVYDE",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_abba_2",
+    "motif_key": "apc_abba",
+    "pathway": "APC/C",
+    "window": "VVVVVVVVVVVVVVVVVVVIMLHRE",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_abba_3",
+    "motif_key": "apc_abba",
+    "pathway": "APC/C",
+    "window": "DDDDDDDDDDDDDDDDDLRLFWESS",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_abba_4",
+    "motif_key": "apc_abba",
+    "pathway": "APC/C",
+    "window": "QQQQQQQQQQQQQQLRMHNETTTTT",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_abba_5",
+    "motif_key": "apc_abba",
+    "pathway": "APC/C",
+    "window": "AAAAAAAAAAAAAAALNMFGEWWWW",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_abba_6",
+    "motif_key": "apc_abba",
+    "pathway": "APC/C",
+    "window": "EEEEEEEEEEEEEEEEEEIRVYKDT",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_apc_abba_7",
+    "motif_key": "apc_abba",
+    "pathway": "APC/C",
+    "window": "CCCCCCCCCCCCCCCCCCCVDMYYE",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_ndeg_primary_0",
+    "motif_key": "ndeg_primary",
+    "pathway": "Arg/N-degron",
+    "window": "KTQCASDSPHCEMGSDIAAMKEPWR",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_ndeg_primary_1",
+    "motif_key": "ndeg_primary",
+    "pathway": "Arg/N-degron",
+    "window": "HKVKKNCMLHPIKALFEKGLLGLIT",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_ndeg_primary_2",
+    "motif_key": "ndeg_primary",
+    "pathway": "Arg/N-degron",
+    "window": "HVMVFKNYRCICLIQTGSQTLLIRV",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_ndeg_primary_3",
+    "motif_key": "ndeg_primary",
+    "pathway": "Arg/N-degron",
+    "window": "IETDQPCIRQLVSHLHLLLNEAHNG",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_ndeg_primary_4",
+    "motif_key": "ndeg_primary",
+    "pathway": "Arg/N-degron",
+    "window": "RLQALVCKLPSSGTLCCRSASRIKY",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_ndeg_primary_5",
+    "motif_key": "ndeg_primary",
+    "pathway": "Arg/N-degron",
+    "window": "YTTALLIETMDKFNEKTIAVAGLLY",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_ndeg_primary_6",
+    "motif_key": "ndeg_primary",
+    "pathway": "Arg/N-degron",
+    "window": "FPPTKWFTDTNVSFELFSYFGAKCI",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_ndeg_primary_7",
+    "motif_key": "ndeg_primary",
+    "pathway": "Arg/N-degron",
+    "window": "KTTKNRCQATLNEGHSSEIPHCCDG",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_cdeg_gly_end_0",
+    "motif_key": "cdeg_gly_end",
+    "pathway": "DesCEND / C-degron",
+    "window": "QEAECYDDIQIVRQRLLLVECGVLG",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_cdeg_gly_end_1",
+    "motif_key": "cdeg_gly_end",
+    "pathway": "DesCEND / C-degron",
+    "window": "KIKLQQSPREVLCQATIGYPRPGRG",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_cdeg_gly_end_2",
+    "motif_key": "cdeg_gly_end",
+    "pathway": "DesCEND / C-degron",
+    "window": "DNQLRPQPLPDHMWLASCFNGTPTG",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_cdeg_gly_end_3",
+    "motif_key": "cdeg_gly_end",
+    "pathway": "DesCEND / C-degron",
+    "window": "AVYFISIPTGVSASPPAQCAGNDKG",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_cdeg_gly_end_4",
+    "motif_key": "cdeg_gly_end",
+    "pathway": "DesCEND / C-degron",
+    "window": "EHLGTQLTIRMAIDGFDRPLFCDSG",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_cdeg_gly_end_5",
+    "motif_key": "cdeg_gly_end",
+    "pathway": "DesCEND / C-degron",
+    "window": "GHSLLVTCQLAWRLAATAKPKPLAG",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_cdeg_gly_end_6",
+    "motif_key": "cdeg_gly_end",
+    "pathway": "DesCEND / C-degron",
+    "window": "NLVGEIEQDKKKGRVASAASFFGTG",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_cdeg_gly_end_7",
+    "motif_key": "cdeg_gly_end",
+    "pathway": "DesCEND / C-degron",
+    "window": "VCPNLFEIGSCCHEHFNIGDFLLFG",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_mdm2_p53_0",
+    "motif_key": "mdm2_p53",
+    "pathway": "MDM2",
+    "window": "RRRRRRRRRRRRRRFTALWQEILLL",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_mdm2_p53_1",
+    "motif_key": "mdm2_p53",
+    "pathway": "MDM2",
+    "window": "VVVVVVVVVVVVVVVVFLCLWRGIF",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_mdm2_p53_2",
+    "motif_key": "mdm2_p53",
+    "pathway": "MDM2",
+    "window": "GGGGGGGGGGGFNMGWNYIGGGGGG",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_mdm2_p53_3",
+    "motif_key": "mdm2_p53",
+    "pathway": "MDM2",
+    "window": "WWWWWWWWWWWWWWWWFRGPWDMVL",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_mdm2_p53_4",
+    "motif_key": "mdm2_p53",
+    "pathway": "MDM2",
+    "window": "LLLLLLLLLLLLLLLFKWCWMFLFF",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_mdm2_p53_5",
+    "motif_key": "mdm2_p53",
+    "pathway": "MDM2",
+    "window": "FFFFFFFFFFFFFIAWGAVMMMMMM",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_mdm2_p53_6",
+    "motif_key": "mdm2_p53",
+    "pathway": "MDM2",
+    "window": "KKKKKKKKKKKFFHGWSYITTTTTT",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_mdm2_p53_7",
+    "motif_key": "mdm2_p53",
+    "pathway": "MDM2",
+    "window": "GGGGGGGGGGGGGFSAAWPGIGGGG",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_nedd4_ppy_0",
+    "motif_key": "nedd4_ppy",
+    "pathway": "HECT-WW",
+    "window": "CCCCCCCCCCCCCCCCCPPAYIIII",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_nedd4_ppy_1",
+    "motif_key": "nedd4_ppy",
+    "pathway": "HECT-WW",
+    "window": "SSSSSSSSSSSSSSSSSSSSPPPYT",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_nedd4_ppy_2",
+    "motif_key": "nedd4_ppy",
+    "pathway": "HECT-WW",
+    "window": "LLLLLLLLLLLLLLLLLLLLPPIYK",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_nedd4_ppy_3",
+    "motif_key": "nedd4_ppy",
+    "pathway": "HECT-WW",
+    "window": "MMMMMMMMMMMMMMMMMPPAYGGGG",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_nedd4_ppy_4",
+    "motif_key": "nedd4_ppy",
+    "pathway": "HECT-WW",
+    "window": "EEEEEEEEEEEEEEEEEEEPPRYVV",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_nedd4_ppy_5",
+    "motif_key": "nedd4_ppy",
+    "pathway": "HECT-WW",
+    "window": "KKKKKKKKKKKKKKKKKKKPPFYSS",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_nedd4_ppy_6",
+    "motif_key": "nedd4_ppy",
+    "pathway": "HECT-WW",
+    "window": "KKKKKKKKKKKKKKKKKKKKKPPAY",
+    "ptm_tags": {}
+  },
+  {
+    "key": "seed_nedd4_ppy_7",
+    "motif_key": "nedd4_ppy",
+    "pathway": "HECT-WW",
+    "window": "NNNNNNNNNNNNNNNNNNNNPPGYG",
+    "ptm_tags": {}
+  }
+]
