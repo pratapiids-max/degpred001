@@ -44,6 +44,31 @@ pip install ".[gui]"     # + PyQt5 for the PyMOL dialog
 pip install ".[dev]"     # + pyflakes
 ```
 
+## Auto-annotation (UniProt)
+
+`degron_finder.annotations` fetches PTM and ubiquitination evidence so motifs
+with `requires_ptm` get scored against real data:
+
+- **Phospho / acetyl / hydroxy** sites from UniProt `Modified residue` features
+- **K-GlyGly ubiquitination** sites from UniProt `Cross-link` features — hits
+  spanning a known ubiquitinated lysine gain a `known_ubiquitination_site`
+  metric and an `ubiquitination_evidence` score bonus
+- **PDB → UniProt** chain resolution via the RCSB data API (object names that
+  look like PDB IDs resolve automatically; otherwise pass `uniprot_acc`)
+- **Caching** in `~/.degron_finder_cache/` (override with `DEGRONFINDER_CACHE`);
+  every network call is failure-tolerant — offline use degrades to warnings,
+  never exceptions
+
+```python
+from degron_finder import run_scan
+hits = run_scan("1TUP", chain="A", auto_annotate=True)            # resolves PDB -> P04637
+hits = run_scan("my_obj", auto_annotate=True, uniprot_acc="P25963")
+```
+
+Note: PhosphoSitePlus is richer than UniProt but requires credentials; export
+its site tables and load them with `load_ptms_from_file()` / the GUI "Load PTM
+File" to combine both sources.
+
 ## Calibration & benchmarking
 
 The heuristic score (`total_score`) is a ranking signal, not a probability.

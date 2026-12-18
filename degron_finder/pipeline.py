@@ -44,11 +44,16 @@ def run_scan(
     visualize: bool = True,
     print_summary: bool = True,
     calibrator_path: Optional[str] = None,
+    auto_annotate: bool = False,
+    uniprot_acc: str = "",
 ) -> List[DegronHit]:
     """Scan an object (optionally one chain) for degrons and return scored hits, sorted.
 
     Shared pipeline for the PyMOL command (scan_degrons_v8) and the GUI dialog.
     When min_score is None no score filtering is applied and all hits are returned.
+    With auto_annotate=True, PTM and K-GlyGly ubiquitination evidence is fetched
+    from UniProt (cached; PDB-ID object names are resolved via RCSB) and merged
+    with any user-supplied PTMs.
     """
     from pymol import cmd
 
@@ -61,6 +66,17 @@ def run_scan(
             ext_ptms.setdefault(k, set()).update(v)
     for k, v in _parse_external_ptms_str(ptms).items():
         ext_ptms.setdefault(k, set()).update(v)
+
+    ubi_sites: Set[str] = set()
+    if auto_annotate:
+        from .annotations import annotate_object
+
+        first_chain = chains[0] if len(chains) == 1 else ""
+        auto_ptms, ubi_sites, annotate_warnings = annotate_object(obj, chain=first_chain, uniprot_acc=uniprot_acc)
+        for k, v in auto_ptms.items():
+            ext_ptms.setdefault(k, set()).update(v)
+        for w in annotate_warnings:
+            print(f"[Degron Finder] annotate: {w}")
 
     motifs = DEGRON_DB + list(extra_motifs or []) + (load_degronopedia_pack(pack_file) if pack_file else [])
     scanner, scorer = SequenceScanner(), DegronScorer()
