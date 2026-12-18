@@ -4,7 +4,7 @@ pymol is imported lazily so this module can be imported without PyMOL.
 """
 from __future__ import annotations
 
-from typing import Dict, List, Optional, Set
+from typing import Any, Dict, List, Optional, Set
 
 from .knowledge_base import DEGRON_DB, load_degronopedia_pack
 from .models import DegronHit, DegronMotif
@@ -43,6 +43,7 @@ def run_scan(
     flank: int = 0,
     visualize: bool = True,
     print_summary: bool = True,
+    calibrator_path: Optional[str] = None,
 ) -> List[DegronHit]:
     """Scan an object (optionally one chain) for degrons and return scored hits, sorted.
 
@@ -87,6 +88,7 @@ def run_scan(
             viz.map_potential_surfaces(obj, target_ref, None, chain_maps=chain_maps)
 
     results: List[DegronHit] = []
+    raw_by_index: List[Any] = []
     for ch in chains:
         ctx = StructuralContext(obj, ch)
         if not ctx.records:
@@ -100,8 +102,15 @@ def run_scan(
             flank_residues=int(flank or 0),
         ):
             results.append(scorer.score(rh, ctx, electro_mapper=mapper, use_apbs=apbs_flag))
+            raw_by_index.append((rh, ctx.records))
 
     results = scorer.apply_cooperative_synergy(results)
+    if calibrator_path:
+        from .calibration import CalibratedScorer, LogisticModel
+
+        calibrator = CalibratedScorer(LogisticModel.load(calibrator_path))
+        for hit, (rh, records) in zip(results, raw_by_index):
+            calibrator.annotate(hit, rh, records)
     filtered = [h for h in results if min_score is None or h.total_score >= float(min_score)]
     if visualize and viz is not None:
         for idx, h in enumerate(filtered):

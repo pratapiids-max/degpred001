@@ -44,6 +44,36 @@ pip install ".[gui]"     # + PyQt5 for the PyMOL dialog
 pip install ".[dev]"     # + pyflakes
 ```
 
+## Calibration & benchmarking
+
+The heuristic score (`total_score`) is a ranking signal, not a probability.
+`degron_finder.calibration` adds a calibrator on top: a pure-Python logistic
+model over sequence/PTM features that maps each hit to a calibrated
+`calibrated_probability`.
+
+```bash
+python scripts/make_seed_benchmark.py            # synthetic seed windows (from DEGRON_DB patterns)
+python scripts/train_calibrator.py               # train + LOO-by-pathway report -> data/calibrator_v1.json
+```
+
+Then in PyMOL or headless:
+
+```python
+from degron_finder import run_scan
+hits = run_scan("1CDK2", chain="A", calibrator_path="data/calibrator_v1.json")
+```
+
+- **Metrics**: `degron_finder.evaluation` provides dependency-free ROC-AUC,
+  average precision (PR-AUC), precision@k, and per-group reports.
+- **Honest caveat**: the committed seed dataset (`data/benchmark/seed_degrons.json`)
+  is *synthetic* — consensus-derived windows generated from the knowledge-base
+  patterns, with cross-pathway matches as negatives. It exists to exercise the
+  harness, not to claim real-world performance. To calibrate on real evidence,
+  export curated E3↔substrate↔degron tuples (UbiBrowser, E3Atlas, BioGRID) into
+  the same JSON schema (`key`, `motif_key`, `pathway`, `window`, `ptm_tags`) and
+  rerun `scripts/train_calibrator.py`. The reported per-pathway LOO metrics are
+  printed every training run so the score's quality is always visible.
+
 ## Install into PyMOL
 
 **Option A — plugin zip (recommended).** Build and install the plugin archive:

@@ -80,6 +80,7 @@ class DegronHit:
     cooperative_partners: List[str] = field(default_factory=list)
     ptm_status: str = "N/A"
     warnings: List[str] = field(default_factory=list)
+    calibrated_probability: Optional[float] = None
 
     @property
     def span_label(self) -> str:
