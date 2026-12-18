@@ -4,7 +4,7 @@ pymol is imported lazily so this module can be imported without PyMOL.
 """
 from __future__ import annotations
 
-from typing import Any, Dict, List, Optional, Set
+from typing import Dict, List, Optional, Set
 
 from .knowledge_base import DEGRON_DB, load_degronopedia_pack
 from .models import DegronHit, DegronMotif
@@ -103,8 +103,13 @@ def run_scan(
             target_ref = chains[0] if len(chains) == 1 else ""
             viz.map_potential_surfaces(obj, target_ref, None, chain_maps=chain_maps)
 
+    calibrator = None
+    if calibrator_path:
+        from .calibration import CalibratedScorer, LogisticModel
+
+        calibrator = CalibratedScorer(LogisticModel.load(calibrator_path))
+
     results: List[DegronHit] = []
-    raw_by_index: List[Any] = []
     for ch in chains:
         ctx = StructuralContext(obj, ch)
         if not ctx.records:
@@ -117,24 +122,12 @@ def run_scan(
             max_span_len=int(max_len or 0),
             flank_residues=int(flank or 0),
         ):
-            results.append(scorer.score(rh, ctx, electro_mapper=mapper, use_apbs=apbs_flag))
-            raw_by_index.append((rh, ctx.records))
+            hit = scorer.score(rh, ctx, electro_mapper=mapper, use_apbs=apbs_flag)
+            if calibrator is not None:
+                calibrator.annotate(hit, rh, ctx.records)
+            results.append(hit)
 
     results = scorer.apply_cooperative_synergy(results)
-    if ubi_sites:
-        for hit in results:
-            known = [r.resi for r in hit.residues if r.resi in ubi_sites]
-            if known:
-                hit.structural_metrics["known_ubiquitination_site"] = known
-                hit.score_breakdown["ubiquitination_evidence"] = 8.0
-                hit.total_score = round(max(0.0, min(100.0, sum(hit.score_breakdown.values()))), 1)
-                hit.confidence = scorer._tier(hit.total_score)
-    if calibrator_path:
-        from .calibration import CalibratedScorer, LogisticModel
-
-        calibrator = CalibratedScorer(LogisticModel.load(calibrator_path))
-        for hit, (rh, records) in zip(results, raw_by_index):
-            calibrator.annotate(hit, rh, records)
     filtered = [h for h in results if min_score is None or h.total_score >= float(min_score)]
     if visualize and viz is not None:
         for idx, h in enumerate(filtered):

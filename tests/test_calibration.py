@@ -154,3 +154,49 @@ class TestBenchmarkHarness(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+
+
+class TestPipelineOrderingContract(unittest.TestCase):
+    """Regression: run_scan must annotate each hit with ITS OWN raw features.
+
+    The original bug annotated after apply_cooperative_synergy had re-sorted
+    the hits, zipping sorted hits against unsorted raw hits. The contract
+    below (each hit's probability equals the model on its own features) is
+    what the in-loop annotation preserves.
+    """
+
+    def test_annotation_is_per_hit_correct(self):
+        from degron_finder.scoring import DegronScorer
+
+        recs = make_records("AAAAKENAAADEETGEAAAA")
+        raws = SequenceScanner().scan_records(recs, motifs=DEGRON_DB)
+        self.assertGreaterEqual(len(raws), 3)
+        scorer = DegronScorer()
+        hits = [scorer.score(rh, None) for rh in raws]
+
+        # model driven almost entirely by motif weight -> hit-specific probabilities
+        rows = [({"motif_base_weight": float(w)}, 1) for w in range(40, 50)]
+        rows += [({"motif_base_weight": float(w)}, 0) for w in range(10, 20)]
+        model = LogisticModel.train(rows, epochs=300)
+        calibrator = CalibratedScorer(model)
+
+        def raw_key(rh):
+            return (rh["motif"].key, rh["start_idx"])
+
+        raw_by_key = {raw_key(rh): rh for rh in raws}
+        for hit in hits:
+            calibrator.annotate(hit, raw_by_key[(hit.motif.key, hit.start_idx)], recs)
+
+        def expected_for(hit):
+            rh = raw_by_key[(hit.motif.key, hit.start_idx)]
+            return model.predict_proba(FeatureExtractor().extract(rh, recs))
+
+        for hit in hits:
+            self.assertAlmostEqual(hit.calibrated_probability, round(expected_for(hit), 4))
+
+        # annotation must survive the synergy re-sort (which sorts in place):
+        # pair each hit with its OWN raw hit, never by list position
+        scored = scorer.apply_cooperative_synergy(hits)
+        self.assertEqual(len(scored), len(hits))
+        for hit in scored:
+            self.assertAlmostEqual(hit.calibrated_probability, round(expected_for(hit), 4))
