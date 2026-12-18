@@ -180,17 +180,23 @@ class TestPipelineOrderingContract(unittest.TestCase):
         model = LogisticModel.train(rows, epochs=300)
         calibrator = CalibratedScorer(model)
 
-        for hit, rh in zip(hits, raws):
-            calibrator.annotate(hit, rh, recs)
+        def raw_key(rh):
+            return (rh["motif"].key, rh["start_idx"])
 
-        for hit, rh in zip(hits, raws):
-            expected = model.predict_proba(FeatureExtractor().extract(rh, recs))
-            self.assertAlmostEqual(hit.calibrated_probability, round(expected, 4))
+        raw_by_key = {raw_key(rh): rh for rh in raws}
+        for hit in hits:
+            calibrator.annotate(hit, raw_by_key[(hit.motif.key, hit.start_idx)], recs)
 
-        # and annotation survives the synergy re-sort untouched
+        def expected_for(hit):
+            rh = raw_by_key[(hit.motif.key, hit.start_idx)]
+            return model.predict_proba(FeatureExtractor().extract(rh, recs))
+
+        for hit in hits:
+            self.assertAlmostEqual(hit.calibrated_probability, round(expected_for(hit), 4))
+
+        # annotation must survive the synergy re-sort (which sorts in place):
+        # pair each hit with its OWN raw hit, never by list position
         scored = scorer.apply_cooperative_synergy(hits)
-        for hit, rh in zip(hits, raws):
-            self.assertAlmostEqual(
-                hit.calibrated_probability,
-                round(model.predict_proba(FeatureExtractor().extract(rh, recs)), 4),
-            )
+        self.assertEqual(len(scored), len(hits))
+        for hit in scored:
+            self.assertAlmostEqual(hit.calibrated_probability, round(expected_for(hit), 4))
