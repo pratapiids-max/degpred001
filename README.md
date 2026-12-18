@@ -68,6 +68,27 @@ hits = run_scan("my_obj", auto_annotate=True, uniprot_acc="P25963")
 Note: PhosphoSitePlus is richer than UniProt but requires credentials; export
 its site tables and load them with `load_ptms_from_file()` / the GUI "Load PTM
 File" to combine both sources.
+## Neo-degron discovery from mutations
+
+`degron_finder.neo` finds degrons **gained or lost by mutations** — candidate
+neo-degrons (e.g. a point mutation completing a DSGxxS or ETGE motif) and
+loss-of-degron events:
+
+```bash
+python scripts/neo_degron_scan.py --seq "PETFSDLWKLLPEN..." --mut R175H T284R --json report.json
+```
+
+```python
+from degron_finder import neo_degron_report
+rep = neo_degron_report(wt_seq, ["R175H", "T284R"])
+# rep["neo_degrons"]: gained hits (motif, E3, span, sequence)
+# rep["lost_degrons"]: destroyed hits
+```
+
+Mutations are HGVS-style protein substitutions with strict reference checking
+(`W8R` fails cleanly if residue 8 is not W). Feed WT and mutant sequences from
+TCGA/CPTAC missense calls to screen cancer mutation sets for degron-creating
+or degron-breaking events.
 
 ## Calibration & benchmarking
 
